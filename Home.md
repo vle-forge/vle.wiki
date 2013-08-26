@@ -1,1 +1,2 @@
-* [roadmap](roadmap)
+* Contribute with [paths](paths)
+* See the [roadmap](roadmap)
