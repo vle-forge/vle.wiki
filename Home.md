@@ -2,36 +2,31 @@ This wiki is intented to give technical details for the [vle-project](http://www
 
 The current version is vle-1.1-0-beta4. See [older or alternative versions](#wiki-olderversions).
  
+### VLE packages
 
-### License
+VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install. See the [packages page](packages).
 
-VLE is a c++ software. 
-VLE is distributed under the GNU General Public License
+Note that before vle-1.1, packages are used only for models 
+(see [older or alternative versions](#wiki-olderversions) for more information.
 
-### Requirements
+### VLE ports
 
-The dependancies of vle are : 
-
-* c++ compiler g++
-* CMake cross plateform make
-* boost libraries (date-time, serialization, filesystem, test, thread, program-options, regex, chrono, asio) 
-* gtkmm libraries
-* libarchive
-
-
+VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](rvle) and [pyvle](pyvle)
 
 ### Compiler support
 
 * g++
 * mingw (under windows)
 
-### Todo list
+### Requirements
 
-See the [Roadmap](wiki/roadmap)
+The dependencies of VLE are : 
 
-### Bug reports
-
-See the page [write patchs](wiki/patchs)
+* c++ compiler g++
+* CMake cross plateform make
+* boost libraries (date-time, serialization, filesystem, test, thread, program-options, regex, chrono, asio) 
+* gtkmm libraries
+* libarchive
 
 ### <a name="olderversions"/> Older and alternative versions
 
@@ -40,3 +35,11 @@ Versions that are mentionned on this wiki :
 * vle-dev, [see special page] (wiki/Special Page for vle dev)
 * vle-1.0.3 [see special page] (wiki/Special Page for vle 1.0.3)
 * vle-1.0-dev [see special page] (wiki/Special Page for vle 1.0 dev)
+
+### Bug reports
+
+See the page [write patchs](wiki/patchs)
+
+### Todo list
+
+See the [Roadmap](wiki/roadmap)
