@@ -3,14 +3,14 @@ The documentation concerns the current version which is vle-1.1-0-beta4. See [ol
  
 ### VLE packages
 
-VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install. See the [packages page](packages).
+VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install. See the [packages page](wiki/packages).
 
 Note that before vle-1.1, packages are used only for models 
 (see [older or alternative versions](#wiki-olderversions) for more information.
 
 ### VLE ports
 
-VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](rvle) and [pyvle](pyvle)
+VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](wiki/rvle) and [pyvle](wiki/pyvle)
 
 ### Compiler support
 
