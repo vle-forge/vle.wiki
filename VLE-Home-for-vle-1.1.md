@@ -1,5 +1,4 @@
 
-
 The VLE home directory contains bianrioes of packages, configuration file and log files. You should not directly this directory unless you know what you are doing. It has the following hierarchy:
 
     $VLE_HOME 
@@ -19,5 +18,5 @@ VLE_HOME refers to the location of the VLE home directory. It can be set using t
 
 #### The content of pkgs-1.1 environment variable
 
-The packages in </tt>VLE_HOME/pkgs-1.1</tt> are binaries of packages, they are automatically placed into this directory once a source package have been compiled.  
+The packages in </tt>VLE_HOME/pkgs-1.1</tt> are binaries of packages, they are automatically placed into this directory once a source package have been compiled. To compile a package see the [VLE application](VLE-application-for-vle1.1).
 
