@@ -1,6 +1,6 @@
 This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
 
-The current version is vle-1.1-0-beta4. See [older or alternative versions](Older and alternative versions).
+The current version is vle-1.1-0-beta4. See [older or alternative versions](#wiki-olderversions).
  
 
 ### License
@@ -8,7 +8,7 @@ The current version is vle-1.1-0-beta4. See [older or alternative versions](Olde
 VLE is a c++ software. 
 VLE is distributed under the GNU General Public License
 
-### Requirements for vle-1.1.0-beta4
+### Requirements
 
 The dependancies of vle are : 
 
@@ -33,8 +33,7 @@ See the [Roadmap](wiki/roadmap)
 
 See the page [write patchs](wiki/patchs)
 
-
-### Older and alternative versions
+### <a name="olderversions"/> Older and alternative versions
 
 Versions that are mentionned on this wiki :
 * current version, vle-1.1.0-beta4
