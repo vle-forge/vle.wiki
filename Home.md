@@ -3,7 +3,7 @@ The documentation concerns the current version which is vle-1.1-0-beta4. See [ol
  
 ### VLE packages
 
-VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [packages page](wiki/packages).
+VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [packages page](wiki/VLE Packages).
 
 Note that before vle-1.1, packages are used only for models 
 (see [older or alternative versions](#wiki-olderversions) for more information.
