@@ -11,7 +11,7 @@ Installation process is given on the download page.
 
 ### VLE home
 
-The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should not directly modified this directory unless you know what you are doing.
+The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should modify directly this directory unless you know what you are doing.
 
 ### VLE packages
 
