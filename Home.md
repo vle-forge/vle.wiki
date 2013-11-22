@@ -1,6 +1,5 @@
 This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
-
-The current version is vle-1.1-0-beta4. See [older or alternative versions](#wiki-olderversions).
+This documentation contained on this wiki  concerns the current version is vle-1.1-0-beta4 and . See [older or alternative versions](#wiki-olderversions) for specific informations.
  
 ### VLE packages
 
