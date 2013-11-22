@@ -31,10 +31,3 @@ The dependencies of VLE are :
 * gtkmm libraries
 * libarchive
 
-### Bug reports
-
-See the page [write patchs](wiki/patchs)
-
-### Todo list
-
-See the [Roadmap](wiki/roadmap)
