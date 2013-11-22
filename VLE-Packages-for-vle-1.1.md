@@ -25,18 +25,22 @@ Packages in VLE are autonomous projects which gather for example source code of 
 
 A package or project in VLE have several directory and sub-directory. Although all files have their importance we will detail only the most important. 
 
-### The CMakeLists.txt files 
+### The VPZ files into the exp directory (eg. mymodel.cpp)
 
-These file are present in each subdirectory of a package. Depending on their location they have different roles.
-For examples the <tt>CMakeLists.txt</tt> file at the root directory declares the project and search for VLE includes and binaries. The <tt>CMakeLists.txt</tt> in <tt>src/</tt> declares the cpp target to compile and to install. 
-
-If you have the most integrated mode of use of VLE (using [gvle](GVLE-Application-for-vle1.1) and modeling plugins), you should not have to modify them.
+A VPZ file represents a model and the experiment associated to the model. It can be simulated by [vle application](VLE-Application-for-vle1.1). You can edit the model with the [gvle application](GVLE-Application-for-vle1.1).
 
 ### The cpp into src directory (eg. mydynamics.cpp)
 
-Each <tt>cpp</tt> files into <tt>src/</tt> and represent a DEVS dynamics ( 
+If you have the most integrated mode of use of VLE (using modeling plugins into [gvle](GVLE-Application-for-vle1.1)), it is not required that you modify these files. 
 
- 
+Each <tt>cpp</tt> files into <tt>src/</tt> and represents an atomic model. An atomic model is a cpp class that inherits from <tt>vle::devs::Dynacmis</tt>. Moreover a macro such as <tt>DECLARE_DYNAMICS</tt>
+
+### The CMakeLists.txt files 
+
+Once again, if you have the most integrated mode of use of VLE it is not required that you modify these files. 
+
+These file are present in each subdirectory of a package. Depending on their location they have different roles.
+For examples the <tt>CMakeLists.txt</tt> file at the root directory declares the project and search for VLE includes and binaries. The <tt>CMakeLists.txt</tt> in <tt>src/</tt> declares the cpp target to compile and to install.  
 
 
 ### Howto use VLE with packages
