@@ -7,7 +7,7 @@ The home directory of VLE is defined by the environment variable <tt>VLE_HOME</t
 * <tt>$HOME/vle</tt> on Win32 systems which corresponds to the variables: <tt>%HOMEDRIVE%%HOMEPATH%\vle</tt> (eg. <tt>c:\\documents and settings\\user\\vle</tt>).
 
 The home directory of VLE have the following hierarchy:
-``
+
     $VLE_HOME <br /> 
        ├─ pkgs           ; the directory of VLE's packages<br /> 
        │   └─ firemanqss ; an example of paquet: firemanqss.<br /> 
@@ -18,7 +18,7 @@ The home directory of VLE have the following hierarchy:
        │       ├─ lib<br /> 
        │       └─ src<br /> 
        └─ vle.log        ; log of previous execution of VLE<br /> 
-``
+
 If you wan to use packages with VLE, GVLE etc. you need to copy or link the directory into the <tt>$VLE_HOME/pkgs</tt> directory. For example, on Linux/Unix systems:
 
 <source lang=bash>
