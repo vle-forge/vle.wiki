@@ -3,7 +3,7 @@ The documentation concerns the version which is vle-1.1.
 
 ### VLE home
 
-The VLE_HOME is a directory that contains log files, binaries of [VLE packages](wiki/VLE Packages for vle 1.1). To get information on this directory and how to modify it; see [VLE_HOME page](wiki/VLE Home for vle 1.1).
+The VLE_HOME is a directory that contains log files, binaries of [VLE packages](wiki/VLE-Packages-for-vle-1.1). To get information on this directory and how to modify it; see [VLE_HOME page](wiki/VLE Home for vle 1.1).
 
 ### VLE packages
 
