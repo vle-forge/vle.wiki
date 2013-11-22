@@ -1,15 +1,5 @@
 This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page) 
-
-### [Documentation] (wiki/Documentation)
-### Requirements
-### License
-### Compiler support
-### Projects using VLE
-### Todo list
-See the [Roadmap](wiki/roadmap)
-### Get support
-### Bug reports
-Contribute with [patchs](wiki/patchs)
-### Mailing list
-### Credits
-The [VLE Team](wiki/VLE-Development-Team)
+Versions of vle :
+* [vle-dev] (wiki/Home-dev)
+* [vle-1.1.0-beta4] (wiki/Home-1.1.0-beta4)
+* [vle-1.0.3] (wiki/Home-1.0.3)
