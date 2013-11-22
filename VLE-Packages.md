@@ -1,6 +1,5 @@
 Packages in VLE are autonomous project which regroup source code of DEVS models, VPZ files, documentations and datas. The goal of the packages in VLE are to propose an easily aspect to develop big models and share models between modeler. Package are introduced in VLE 0.8.
 
-
 ### Home of VLE
 
 The home directory of VLE is defined by the environment variable <tt>VLE_HOME</tt>. If the environment variable is not defined, VLE use the default path:
@@ -8,18 +7,18 @@ The home directory of VLE is defined by the environment variable <tt>VLE_HOME</t
 * <tt>$HOME/vle</tt> on Win32 systems which corresponds to the variables: <tt>%HOMEDRIVE%%HOMEPATH%\vle</tt> (eg. <tt>c:\\documents and settings\\user\\vle</tt>).
 
 The home directory of VLE have the following hierarchy:
-
- $VLE_HOME
-  ├─ pkgs           ; the directory of VLE's packages
-  │   └─ firemanqss ; an example of paquet: firemanqss.
-  │       ├─ build  ; One directory per package.
-  │       ├─ data
-  │       ├─ doc
-  │       ├─ exp
-  │       ├─ lib
-  │       └─ src
-  └─ vle.log        ; log of previous execution of VLE
-
+``
+    $VLE_HOME <br /> 
+       ├─ pkgs           ; the directory of VLE's packages<br /> 
+       │   └─ firemanqss ; an example of paquet: firemanqss.<br /> 
+       │       ├─ build  ; One directory per package.<br /> 
+       │       ├─ data<br /> 
+       │       ├─ doc<br /> 
+       │       ├─ exp<br /> 
+       │       ├─ lib<br /> 
+       │       └─ src<br /> 
+       └─ vle.log        ; log of previous execution of VLE<br /> 
+``
 If you wan to use packages with VLE, GVLE etc. you need to copy or link the directory into the <tt>$VLE_HOME/pkgs</tt> directory. For example, on Linux/Unix systems:
 
 <source lang=bash>
