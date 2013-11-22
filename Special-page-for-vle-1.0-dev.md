@@ -1,6 +1,6 @@
 The version vle-1.0-dev contains bug fixes in order to compile on recent operating systems.
 
-Binaries, source archive are not distributed. Nevertheless, you can get source from git:
+Binaries and source archive are not distributed. Nevertheless, you can get source from git:
 
 ```
 # Clone the public branch of VLE
