@@ -2,12 +2,12 @@ On this page you can see how to get sources of vle and how to build :
 
 
 ### Get source code 
-You can get sources from either :
-* the git repository : 
+You can get sources from either the git repository 
 
     git clone https://github.com/vle-forge/vle.git
     git checkout -b v1.1 origin/v1.1 
 
+Or the source archive : [Download vle-1.1 on sourceforge](http://sourceforge.net/projects/vle/files/1.1/1.1.0-beta4/vle-1.1.0-beta4.zip/download vle-1.1.0-beta4.tar.gz)
 
 
 
