@@ -3,15 +3,3 @@
 
 ### Requirements
 
-### License
-
-### Compiler support
-
-### Projects using VLE
-
-### Todo list
-See the [Roadmap](wiki/roadmap)
-
-### Get support
-
-### Bug reports
