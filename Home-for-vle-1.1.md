@@ -1,4 +1,4 @@
-This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
+This is the home page for technical documentation of vle-1.1. For the other versions, see the [home page](Home).
 
 ### Get VLE
 You can get vle from :
