@@ -13,6 +13,10 @@ Installation process is given on the download page.
 
 The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should modify directly this directory unless you know what you are doing.
 
+### Applications 
+
+VLE provides three applications : [vle](vle-application-for-vle1.1), gvle(gvle-application-for-vle1.1) and [mvle](mvle-application-for-vle-1.1). ``vle`` is required to simulate the models, ``gvle`` is the gui interface for dsigning models and ``mvle`` is required to use mpi for parallelising simulations. Note that a mpi library should be available for building ``mvle`` (see [install page](Get-vle-from-sources-for-vle1.1))
+
 ### VLE packages
 
 VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [VLE packages page](VLE-Packages-for-vle 1.1).
