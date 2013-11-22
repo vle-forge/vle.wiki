@@ -4,7 +4,7 @@ This wiki is intented to give technical details for the [vle-project](http://www
 You can get vle from :
 * binaries that are distributed on the [vle-project download page](http://www.vle-project.org/wiki/VLE-1.1). 
 Installation process is given on the download page.
-* or from sources : see [this page](Get-vle-for-vle1.1)
+* or from sources : see [this page](Get-vle-from-sources-for-vle1.1)
 
 ### External documentation
 * see the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/)
