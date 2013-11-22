@@ -3,11 +3,11 @@ The documentation concerns the version which is vle-1.1.
 
 ### VLE home
 
-The VLE_HOME is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1). To get information on this directory and how to modify it; see [VLE_HOME page](wiki/VLE Home for vle 1.1).
+The VLE_HOME is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1). To get information on this directory and how to modify it; see [VLE_HOME page](VLE-Home-for-vle 1.1).
 
 ### VLE packages
 
-VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [VLE packages page](wiki/VLE Packages for vle 1.1).
+VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [VLE packages page](VLE-Packages-for-vle 1.1).
 
 Note that before vle-1.1, packages are used only for models 
 (see [older or alternative versions](#wiki-olderversions) for more information.
