@@ -1,0 +1,35 @@
+The VLE configuration 
+
+    gvle.editor.auto-indent=1
+    gvle.editor.font=Monospace 10
+    gvle.editor.highlight-brackets=1
+    gvle.editor.highlight-line=1
+    gvle.editor.highlight-syntax=1
+    gvle.editor.indent-on-tab=1
+    gvle.editor.indent-size=4
+    gvle.editor.show-line-numbers=1
+    gvle.editor.show-right-margin=1
+    gvle.editor.smart-home-end=1
+    gvle.graphics.atomic-color=
+    gvle.graphics.background-color=
+    gvle.graphics.connection-color=
+    gvle.graphics.coupled-color=
+    gvle.graphics.font=Monospace 10
+    gvle.graphics.font-size=10
+    gvle.graphics.foreground-color=
+    gvle.graphics.line-width=3
+    gvle.graphics.selected-color=
+    gvle.packages.auto-build=1
+    vle.daemon.hosts=localhost
+    vle.daemon.ports=8001
+    vle.daemon.processes=1
+    vle.packages.build=cmake --build '%1%'  --target all -- -j4
+    vle.packages.clean=cmake --build '%1%' --target clean
+    vle.packages.configure=cmake -DCMAKE_INSTALL_PREFIX='%1%' -DWITH_DOC=OFF -DWITH_TEST=ON -DWITH_WARNINGS=ON     -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
+    vle.packages.install=cmake --build '%1%' --target install
+    vle.packages.package=cmake --build '%1%' --target package_source
+    vle.packages.test=cmake --build '%1%' --target test
+    vle.packages.unzip=unzip
+    vle.remote.proxy_ip=
+    vle.remote.proxy_port=
+    vle.remote.url=http://www.vle-project.org/pub/1.1
