@@ -1,42 +1,7 @@
-= Packages =
-
 Packages in VLE are autonomous project which regroup source code of DEVS models, VPZ files, documentations and datas. The goal of the packages in VLE are to propose an easily aspect to develop big models and share models between modeler. Package are introduced in VLE 0.8.
 
-== VLE 1.1 package update ==
 
-Since VLE 1.0, packages can now provide shared libraries and plug-ins instead of only plug-ins. Shared libraries must be installed into the 'lib' directory of packages, plug-ins are installed into the 'plugins/simulators' directory.
-
-If you have already developed a package you need to :
-
-1. Update the install directory of your simulators. For example, in your src/CMakeLists.txt file, you need to change the line:
-<source lang="cmake">
-INSTALL(xxx MODULE lib RUNTIME lib ARCHIVE lib)
-</source>
-With:
-<source lang="cmake">
-INSTALL(xxx MODULE plugins/simulator RUNTIME plugins/simulator ARCHIVE
-plugins/simulator)
-</source>
-
-2. Update all your dynamics element in VPZ. With VLE 1.0 the attribute model is not use, you need to remove it and build on plug-ins per class.
-
-To establish a link with an another package, you need to apply several modifications of yours packages.
-
-* add a 'cmake' directory and copy the [http://www.vle-project.org/pub/VleCheckPackageConfig.cmake latest version] of the [[VleCheckPackage.cmake]] scripts
-* add the following line into the root CMakeLists.txt:
-<source lang="cmake">
-FindPackage(VleCheckPackage REQUIRED)
-</source>
-* add the detection of the package you want (always in the root CMakelist.txt):
-<source lang="cmake">
-VleCheckPackage(Xxx package)
-</source>
-The script will assign:
-* <tt>Xxx_FOUND</tt> to '1' of the package is founded in <tt>VLE_HOME</tt>.
-* <tt>Xxx_INCLUDE_DIRS</tt> to <tt>VLE_HOME/pkgs/package/src</tt>
-* <tt>Xxx_LIBRARIES</tt> to the list of file founded into the  <tt>VLE_HOME/pkgs/package/lib/</tt> directory.
-
-== Home of VLE ==
+### Home of VLE
 
 The home directory of VLE is defined by the environment variable <tt>VLE_HOME</tt>. If the environment variable is not defined, VLE use the default path:
 * <tt>$HOME/.vle</tt> on Unix/Linux systems (eg. <tt>/home/user/.vle</tt>).
@@ -67,7 +32,7 @@ cd $VLE_HOME/pkgs
 ln -s $HOME/git/firemanqss
 </source>
 
-== Hierarchy of the package ==
+### Hierarchy of the package
 
 A package or project in VLE have several directory and sub-directory. Each file and directory are important. The following description is a default package in provide in VLE:
 
@@ -86,7 +51,7 @@ A package or project in VLE have several directory and sub-directory. Each file 
   ├─ Readme.txt     ; some notes about your package
   └─ CMakeList.txt  ; a CMake script
 
-== Howto use VLE with packagesUtilisation de VLE avec un projet ==
+### Howto use VLE with packages
 
 The key, in command line interface:
 
@@ -135,13 +100,13 @@ Commands are:
 ** Execute the manager into 4 threads
  vle -m -o 4 --package firemanqss firemanqss.vpz
 
-== Création de paquets sources et binaires ==
+### Création de paquets sources et binaires
 
 * La création des paquets ''sources'' et ''binaires'' est à la charge du programme [http://www.cmake.org CPack]. Le but de ces paquets est double :
 ** Fournir un moyen simple de s'échanger des modèles ;
 ** Préparer la plate-forme VLE à disposer d'un dépôt de modèles.
 
-== Notes API ==
+### Notes API
 
 * We provide, in the <tt>vle::devs::Dynamics</tt> class, a set of functions to access files in the current package or in external package.
 <source lang=cpp>
@@ -183,3 +148,38 @@ getPackageDataFile("file.dat"); // returns "$VLE_HOME/pkgs/<name>/data/file.dat"
 </source>
 
 {{Languages}}
+
+### TODO VLE 1.1 package update
+
+Since VLE 1.0, packages can now provide shared libraries and plug-ins instead of only plug-ins. Shared libraries must be installed into the 'lib' directory of packages, plug-ins are installed into the 'plugins/simulators' directory.
+
+If you have already developed a package you need to :
+
+1. Update the install directory of your simulators. For example, in your src/CMakeLists.txt file, you need to change the line:
+<source lang="cmake">
+INSTALL(xxx MODULE lib RUNTIME lib ARCHIVE lib)
+</source>
+With:
+<source lang="cmake">
+INSTALL(xxx MODULE plugins/simulator RUNTIME plugins/simulator ARCHIVE
+plugins/simulator)
+</source>
+
+2. Update all your dynamics element in VPZ. With VLE 1.0 the attribute model is not use, you need to remove it and build on plug-ins per class.
+
+To establish a link with an another package, you need to apply several modifications of yours packages.
+
+* add a 'cmake' directory and copy the [http://www.vle-project.org/pub/VleCheckPackageConfig.cmake latest version] of the [[VleCheckPackage.cmake]] scripts
+* add the following line into the root CMakeLists.txt:
+<source lang="cmake">
+FindPackage(VleCheckPackage REQUIRED)
+</source>
+* add the detection of the package you want (always in the root CMakelist.txt):
+<source lang="cmake">
+VleCheckPackage(Xxx package)
+</source>
+The script will assign:
+* <tt>Xxx_FOUND</tt> to '1' of the package is founded in <tt>VLE_HOME</tt>.
+* <tt>Xxx_INCLUDE_DIRS</tt> to <tt>VLE_HOME/pkgs/package/src</tt>
+* <tt>Xxx_LIBRARIES</tt> to the list of file founded into the  <tt>VLE_HOME/pkgs/package/lib/</tt> directory.
+
