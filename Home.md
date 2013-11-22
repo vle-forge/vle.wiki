@@ -1,14 +1,16 @@
 This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
 
-Versions that are mentionned on this wiki :
-* vle-dev, [see special page] (wiki/Special Page for vle dev)
-* vle-1.1.0-beta4 [see special page] (wiki/Special Page for vle 1.1.0 beta4)
-* vle-1.0-dev [see special page] (wiki/Special Page for vle 1.0 dev)
-* vle-1.0.3 [see special page] (wiki/Special Page for vle 1.0.3)
+The current version is vle-1.1-0-beta4. See [older or alternative versions] (wiki/Home#.
+ 
 
-### Requirements
+### License
 
-vle-dev requires : 
+VLE is a c++ software. 
+VLE is distributed under the GNU General Public License
+
+### Requirements for vle-1.1.0-beta4
+
+The dependancies of vle are : 
 
 * c++ compiler g++
 * CMake cross plateform make
@@ -16,9 +18,7 @@ vle-dev requires :
 * gtkmm libraries
 * libarchive
 
-### License
 
-VLE is distributed under the GNU General Public License
 
 ### Compiler support
 
@@ -32,3 +32,12 @@ See the [Roadmap](wiki/roadmap)
 ### Bug reports
 
 See the page [write patchs](wiki/patchs)
+
+
+### Older and alternative versions
+
+Versions that are mentionned on this wiki :
+* current version, vle-1.1.0-beta4
+* vle-dev, [see special page] (wiki/Special Page for vle dev)
+* vle-1.0.3 [see special page] (wiki/Special Page for vle 1.0.3)
+* vle-1.0-dev [see special page] (wiki/Special Page for vle 1.0 dev)
