@@ -49,20 +49,20 @@ Or the source archive :
 
 #Build on Ubuntu 12.10
 
-   # install the dependencies
-   sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libboost1.49-dev  \
-       libboost-serialization1.49-dev libboost-date-time1.49-dev libboost-filesystem1.49-dev \
-       libboost-test1.49-dev libboost-regex1.49-dev libboost-program-options1.49-dev         \
-       libboost-thread1.49-dev libboost-chrono1.49-dev libattr1-dev liblzma-dev libacl1-dev  \
-       libarchive-dev libcurl4-gnutls-dev nettle-dev libssl-dev openssl 
-    # build vle
-    cd vle
-    mkdir build
-    cd build
-    cmake -DWITH_GTKSOURCEVIEW=OFF -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=OFF \
-          -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo              \
-          -DCMAKE_INSTALL_PREFIX=/usr ..
-    make
-    make install 
+    # install the dependencies
+    sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libboost1.49-dev  \
+        libboost-serialization1.49-dev libboost-date-time1.49-dev libboost-filesystem1.49-dev \
+        libboost-test1.49-dev libboost-regex1.49-dev libboost-program-options1.49-dev         \
+        libboost-thread1.49-dev libboost-chrono1.49-dev libattr1-dev liblzma-dev libacl1-dev  \
+        libarchive-dev libcurl4-gnutls-dev nettle-dev libssl-dev openssl 
+     # build vle
+     cd vle
+     mkdir build
+     cd build
+     cmake -DWITH_GTKSOURCEVIEW=OFF -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=OFF \
+           -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo              \
+           -DCMAKE_INSTALL_PREFIX=/usr ..
+     make
+     make install 
     
 
