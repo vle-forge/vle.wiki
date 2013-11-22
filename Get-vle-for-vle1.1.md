@@ -47,7 +47,7 @@ Or the source archive :
     make
     sudo make install
 
-#Build on Ubuntu 12.10
+### Build on Ubuntu 12.10
 
     # install the dependencies
     sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libboost1.49-dev  \
