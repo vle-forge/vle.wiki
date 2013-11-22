@@ -1,54 +1,43 @@
-Packages in VLE are autonomous project which regroup source code of DEVS models, VPZ files, documentations and datas. The goal of the packages in VLE are to propose an easily aspect to develop big models and share models between modeler. Package are introduced in VLE 0.8.
+Packages in VLE are autonomous projects which gather for example source code of DEVS models, VPZ files, documentations or datas. The goal of the packages in VLE are to improve the development of big models and the sharing of models and code.
 
-### Home of VLE
+### Example of a package hierarchy
 
-The home directory of VLE is defined by the environment variable <tt>VLE_HOME</tt>. If the environment variable is not defined, VLE use the default path:
-* <tt>$HOME/.vle</tt> on Unix/Linux systems (eg. <tt>/home/user/.vle</tt>).
-* <tt>$HOME/vle</tt> on Win32 systems which corresponds to the variables: <tt>%HOMEDRIVE%%HOMEPATH%\vle</tt> (eg. <tt>c:\\documents and settings\\user\\vle</tt>).
+    $mypackage
+       |─ Authors.txt           ; a Authors file  
+       |─ CMakeCPack.cmake      ; CMake packaging script
+       |─ CMakeLists.txt        ; a root CMakeFile
+       |─ Description.txt       ; a Description file 
+       |─ License.txt           ; a Licence file 
+       |─ News.txt              ; a News file 
+       |─ Readme.txt            ; a Readme file
+       |─ buildvle/             ; the compilation directory, it should not be directly modified
+       |─ cmake/                ; cmake scripts
+       |─ data/                 ; data of your package
+       |─ doc/                  ; documentation of your package
+       |─ exp/                  ; experience, ie. vpz, of your package
+       │   └─ CMakeLists.txt    ; CMake file of the directory exp
+       │   └─ mymodel.vpz       ; your experiment (vpz file)
+       | src/                   ; directory of the source code
+       │   └─ CMakeLists.txt    ; CMake file of the directory src
+       │   └─ mydynamics.cpp    ; cpp code for your dynamics (DEVS atomic model)
+       | test/                  ; directory containing the unit tests for your package
+      
 
-The home directory of VLE have the following hierarchy:
+A package or project in VLE have several directory and sub-directory. Although all files have their importance we will detail only the most important. 
 
-    $VLE_HOME 
-       ├─ pkgs           ; the directory of VLE's packages
-       │   └─ firemanqss ; an example of paquet: firemanqss.
-       │       ├─ build  ; One directory per package.
-       │       ├─ data
-       │       ├─ doc
-       │       ├─ exp
-       │       ├─ lib
-       │       └─ src
-       └─ vle.log        ; log of previous execution of VLE
+### The CMakeLists.txt files 
 
-If you wan to use packages with VLE, GVLE etc. you need to copy or link the directory into the <tt>$VLE_HOME/pkgs</tt> directory. For example, on Linux/Unix systems:
+These file are present in each subdirectory of a package. Depending on their location they have different roles.
+For examples the <tt>CMakeLists.txt</tt> file at the root directory declares the project and search for VLE includes and binaries. The <tt>CMakeLists.txt</tt> in <tt>src/</tt> declares the cpp target to compile and to install. 
 
-<source lang=bash>
-# We have the source of the package in the </tt>$HOME/git</tt> directory:
-cd $HOME/git
-git clone git://www.vle-project.org/git/firemanqss.git
+If you have the most integrated mode of use of VLE (using [gvle](GVLE-Application-for-vle1.1) and modeling plugins), you should not have to modify them.
 
-# We link the directory of the package into the $VLE_HOME/pkgs directory:
-cd $VLE_HOME/pkgs
-ln -s $HOME/git/firemanqss
-</source>
+### The cpp into src directory (eg. mydynamics.cpp)
 
-### Hierarchy of the package
+Each <tt>cpp</tt> files into <tt>src/</tt> and represent a DEVS dynamics ( 
 
-A package or project in VLE have several directory and sub-directory. Each file and directory are important. The following description is a default package in provide in VLE:
+ 
 
- $VLE_HOME/pkgs/firemanqss
-  ├─ build          ; the compilation directory (temporary directory)
-  ├─ cmake          ; cmake scripts
-  ├─ data           ; data of your package
-  ├─ doc            ; documentation of your package
-  ├─ exp            ; experience, ie. vpz, of your package
-  ├─ lib            ; shared library directory (shared between packages) (temporary directory)
-  ├─ plugins        ; simulators, modeling plugins
-  ├─ src            ; models' sources of your package
-  ├─ Authors.txt    ; authors of your package
-  ├─ License.txt    ; license of your package
-  ├─ News.txt       ; news about evolution of your package
-  ├─ Readme.txt     ; some notes about your package
-  └─ CMakeList.txt  ; a CMake script
 
 ### Howto use VLE with packages
 
