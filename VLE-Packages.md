@@ -8,16 +8,16 @@ The home directory of VLE is defined by the environment variable <tt>VLE_HOME</t
 
 The home directory of VLE have the following hierarchy:
 
-    $VLE_HOME <br /> 
-       ├─ pkgs           ; the directory of VLE's packages<br /> 
-       │   └─ firemanqss ; an example of paquet: firemanqss.<br /> 
-       │       ├─ build  ; One directory per package.<br /> 
-       │       ├─ data<br /> 
-       │       ├─ doc<br /> 
-       │       ├─ exp<br /> 
-       │       ├─ lib<br /> 
-       │       └─ src<br /> 
-       └─ vle.log        ; log of previous execution of VLE<br /> 
+    $VLE_HOME 
+       ├─ pkgs           ; the directory of VLE's packages
+       │   └─ firemanqss ; an example of paquet: firemanqss.
+       │       ├─ build  ; One directory per package.
+       │       ├─ data
+       │       ├─ doc
+       │       ├─ exp
+       │       ├─ lib
+       │       └─ src
+       └─ vle.log        ; log of previous execution of VLE
 
 If you wan to use packages with VLE, GVLE etc. you need to copy or link the directory into the <tt>$VLE_HOME/pkgs</tt> directory. For example, on Linux/Unix systems:
 
