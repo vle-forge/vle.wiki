@@ -17,9 +17,6 @@ The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, bin
 
 VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [VLE packages page](VLE-Packages-for-vle 1.1).
 
-Note that before vle-1.1, packages are used only for models 
-(see [older or alternative versions](#wiki-olderversions) for more information.
-
 ### VLE ports
 
 VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](wiki/rvle for vle 1.1) and [pyvle](wiki/pyvle for vle 1.1)
