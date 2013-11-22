@@ -13,10 +13,12 @@ Details are given to users in order to upgrade form one version to another:
 
 TODO
 
+### Todo list
+
+See the [Roadmap](wiki/roadmap)
+
 ### Bug reports
 
 See the page [write patchs](wiki/patchs)
 
-### Todo list
 
-See the [Roadmap](wiki/roadmap)
