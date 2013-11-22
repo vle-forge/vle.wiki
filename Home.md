@@ -1,3 +1,5 @@
+This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page) 
+
 ### [Documentation] (wiki/Documentation)
 ### Requirements
 ### License
