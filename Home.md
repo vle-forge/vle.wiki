@@ -3,6 +3,7 @@ This wiki is intented to give technical details for the [vle-project](http://www
 Versions that are mentionned on this wiki :
 * vle-dev, [see special Page] (wiki/Special Page for vle dev)
 * vle-1.1.0-beta4 [see special Page] (wiki/Special Page for vle 1.1.0 beta4)
+* vle-1.0-dev [see special Page] (wiki/Special Page for vle 1.0 dev)
 * vle-1.0.3 [see special Page] (wiki/Special Page for vle 1.0.3)
 
 ### Requirements
