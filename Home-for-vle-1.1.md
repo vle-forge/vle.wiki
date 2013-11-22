@@ -6,11 +6,9 @@ You can get vle from :
 Installation process is given on the download page.
 * or from sources : see [this page](Get-vle-for-vle1.1)
 
-
-
 ### VLE home
 
-The VLE_HOME is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1). To get information on this directory and how to modify it; see [VLE_HOME page](VLE-Home-for-vle 1.1).
+The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1).
 
 ### VLE packages
 
