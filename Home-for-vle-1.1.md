@@ -17,9 +17,13 @@ VLE provides three applications : [vle](vle-application-for-vle1.1), [gvle](gvle
 
 The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should modify directly this directory unless you know what you are doing.
 
-### VLE packages
+### VLE packages and distribution
 
-VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [VLE packages page](VLE-Packages-for-vle 1.1).
+VLE provides packages for models, extensions, external libraries. See the [VLE packages page](VLE-Packages-for-vle 1.1). For users, modeling consists in developping its own package.
+
+In order to distribute your own packages you can provide a [distribution](Package-distribution-for-vle-1.1).
+VLE offers the possibility to automatically download and install packages from distributions. 
+The modeling extension and tools developped by the VLE development team are thus provided into the [VLE package distribution](VLE-Package-distribution-for-vle-1.1).
 
 ### VLE ports
 
