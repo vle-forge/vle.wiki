@@ -22,9 +22,9 @@ VLE provides packages for models, extensions, external libraries. The packages c
 VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](wiki/rvle for vle 1.1) and [pyvle](wiki/pyvle for vle 1.1)
 
 ### Compiler support
-
-* g++
-* mingw (under windows)
+Operating Systems supported by VLE are Linux/Unix and Windows. Compilers used to build VLE and VLE Packages are :
+* g++ on Linux/Unix
+* mingw on windows
 
 ### Requirements
 
