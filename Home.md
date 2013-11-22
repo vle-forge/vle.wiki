@@ -3,7 +3,7 @@ The documentation concerns the current version which is vle-1.1-0-beta4. See [ol
 
 ### VLE home
 
-The VLE_HOME is a directory that contains log files, binaries [VLE packages](wiki/VLE Packages). To get information on this directory and how to modify it; see [VLE_HOME page](wiki/VLE_HOME).
+The VLE_HOME is a directory that contains log files, binaries of [VLE packages](wiki/VLE Packages). To get information on this directory and how to modify it; see [VLE_HOME page](wiki/VLE_HOME).
 
 Note that before vle-1.1. The location of VLE packages were the same so VLE_HOME contained both the source and the binaries packages.  
 
