@@ -1,5 +1,12 @@
 This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
-The documentation concerns the version which is vle-1.1.
+
+### Get VLE
+You can get vle from :
+* binaries that are distributed on the [vle-project download page](http://www.vle-project.org/wiki/VLE-1.1). 
+Installation process is given on the download page.
+* or from sources : see [this page](Get-vle-for-vle1.1)
+
+
 
 ### VLE home
 
