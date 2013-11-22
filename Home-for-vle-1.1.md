@@ -6,9 +6,12 @@ You can get vle from :
 Installation process is given on the download page.
 * or from sources : see [this page](Get-vle-for-vle1.1)
 
+### External documentation
+* see the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/)
+
 ### VLE home
 
-The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1).
+The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should not directly modified this directory unless you know what you are doing.
 
 ### VLE packages
 
