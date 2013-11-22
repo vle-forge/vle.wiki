@@ -1,4 +1,6 @@
 On this page you can see how to get sources of vle and how to build and install vle-1.1.
+On Debian and Ubuntu, the documentation shows how to install without using the deb package system.
+I you want to produce a deb package, read [this section](#wiki-debpackage)
 
 
 ### Get source code 
@@ -12,7 +14,7 @@ Or the source archive :
 * Download [vle-1.1](http://sourceforge.net/projects/vle/files/1.1/1.1.0-beta4/vle-1.1.0-beta4.zip/download vle-1.1.0-beta4.tar.gz)  on sourceforge
 * decompress the archive (use ``tar xfz`` on linux and for example 7zip on windows)
 
-### Build on linux Debian Sid  
+### Build on Debian Sid  
 
     # install the dependencies
     sudo aptitude install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libgtksourceviewmm-2.0-dev \
@@ -64,5 +66,18 @@ Or the source archive :
            -DCMAKE_INSTALL_PREFIX=/usr ..
      make
      make install 
-    
+
+### <a name="debpackage" /> Building a Deb package (Ubuntu or Debian).
+
+Rather than installing directly the binaries and include, you can buil a debian package. Replace :
+
+     make
+     make install 
+   
+with :
+
+     make
+     cpack -G DEB
+     sudo  dpkg -i vle-1.1-Linux-i686.deb
+     make install 
 
