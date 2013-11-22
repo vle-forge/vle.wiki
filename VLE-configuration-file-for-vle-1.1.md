@@ -25,7 +25,7 @@ The VLE configuration
     vle.daemon.processes=1
     vle.packages.build=cmake --build '%1%'  --target all -- -j4
     vle.packages.clean=cmake --build '%1%' --target clean
-    vle.packages.configure=cmake -DCMAKE_INSTALL_PREFIX='%1%' -DWITH_DOC=OFF -DWITH_TEST=ON -DWITH_WARNINGS=ON     -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
+    vle.packages.configure=cmake -DCMAKE_INSTALL_PREFIX='%1%' -DWITH_DOC=OFF -DWITH_TEST=ON -DWITH_WARNINGS=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
     vle.packages.install=cmake --build '%1%' --target install
     vle.packages.package=cmake --build '%1%' --target package_source
     vle.packages.test=cmake --build '%1%' --target test
