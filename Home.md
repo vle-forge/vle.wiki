@@ -1,3 +1,3 @@
 * Contribute with [patchs](wiki/patchs)
-* See the [roadmap](roadmap)
-* The [VLE Team](VLE-Development-Team)
+* See the [Roadmap](wiki/roadmap)
+* The [VLE Team](wiki/VLE-Development-Team)
