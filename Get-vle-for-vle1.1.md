@@ -1,6 +1,7 @@
 On this page you can see how to get sources of vle and how to build and install vle-1.1.
+
 On Debian and Ubuntu, the documentation shows how to install without using the deb package system.
-I you want to produce a deb package, read [this section](#wiki-debpackage)
+I you want to produce a deb package, read [this section](#wiki-debpackage).
 
 
 ### Get source code 
@@ -79,5 +80,4 @@ with :
      make
      cpack -G DEB
      sudo  dpkg -i vle-1.1-Linux-i686.deb
-     make install 
 
