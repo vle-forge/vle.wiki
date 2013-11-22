@@ -46,7 +46,7 @@ The <tt>Description.txt</tt> gives the description of the project. You should fi
     Size: 0
     MD5sum: xxxx
 
-You have at least to update the name of the package. You should set the same name as the directory (ie. mypackage). You can set a version to your package. The <tt>Depends</tt> tag should contain a list of packages you depend on for building your dynamics. For example if you use the vle extension for modeling difference equations (see [VLE package distribution](VLE-package-distribution-for-vle-1.1), it has to be mentionned. The <tt>Build-Depends</tt> should contain the list of packages you use without requiring them for the building process, typically it is the vle.output package.
+You have at least to update the name of the package. You should set the same name as the directory (ie. mypackage). You can set a version to your package. The <tt>Depends</tt> tag should contain a list of packages you depend on for building your dynamics. For example if you use the vle extension for modeling difference equations (see [VLE package distribution](VLE-package-distribution-for-vle-1.1)), it has to be mentionned. The <tt>Build-Depends</tt> should contain the list of packages you use (this time,  without requiring them for the building process), typically it can be the vle.output package.
 
 ### The cpp into src directory (eg. mydynamics.cpp)
 
@@ -56,7 +56,7 @@ Each <tt>cpp</tt> files into <tt>src/</tt> and represents an atomic model. An at
 
 ### The CMakeLists.txt files 
 
-Once again, if you have the most integrated mode of use of VLE it is not required that you modify these files. 
+Once again, if you have the most integrated mode of use of VLE, it is not required that you modify these files. 
 
 These file are present in each subdirectory of a package. Depending on their location they have different roles.
 For examples the <tt>CMakeLists.txt</tt> file at the root directory declares the project and search for VLE includes and binaries. The <tt>CMakeLists.txt</tt> in <tt>src/</tt> declares the cpp target to compile and to install.  
