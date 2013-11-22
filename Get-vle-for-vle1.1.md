@@ -10,8 +10,8 @@ Download sources on sourceforge : [vle-1.1.tar.gz](http://sourceforge.net/projec
       libboost-chrono-dev libarchive-dev libasio-dev libopenmpi-dev openmpi-bin
  
     # download and build VLE
-    tar zxf vle-1.1.0-beta4.tar.gz
-    cd vle-1.1.0-beta4
+    tar zxf vle-1.1-beta4.tar.gz
+    cd vle-1.1-beta4
     mkdir build
     cd build
     cmake -DWITH_GTKSOURCEVIEW=OFF -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=ON \
