@@ -1,7 +1,7 @@
 On this page you can see how to get sources of vle and how to build and install vle-1.1.
 
 On Debian and Ubuntu, the documentation shows how to install without using the deb package system.
-I you want to produce a deb package, read [this section](#wiki-debpackage).
+I you want to produce a deb package, read [this section](#wiki-debpackage). You can also use different [building options](#wiki-buildingoptions).
 
 
 ### Get source code 
@@ -80,4 +80,11 @@ with :
      make
      cpack -G DEB
      sudo  dpkg -i vle-1.1-Linux-i686.deb
+
+### <a name="buildingoptions" /> Building options.
+
+The examples of buildings process that are given above can be changed by passing other arguments to cmake :
+* ``-DWITH_MPI`` : if OFF , the mpi application ``mvle`` will not be built, if ON it will require that mpi is intalled on your computer. 
+* ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
+* ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
 
