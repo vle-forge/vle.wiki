@@ -1,13 +1,15 @@
 This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
 The documentation concerns the current version which is vle-1.1-0-beta4. See [older or alternative versions](#wiki-olderversions) for specific informations.
- 
+
 ### VLE home
 
-The VLE_HOME is a directory that contains log files, built packages. See [VLE_HOME page](wiki/VLE_HOME).
+The VLE_HOME is a directory that contains log files, binaries [VLE packages](wiki/VLE Packages). To get information on this directory and how to modify it; see [VLE_HOME page](wiki/VLE_HOME).
+
+Note that before vle-1.1. The location of VLE packages were the same so VLE_HOME contained both the source and the binaries packages.  
 
 ### VLE packages
 
-VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [packages page](wiki/VLE Packages).
+VLE provides packages for models, extensions, external libraries. The packages can be installed using an automatic download and install process. See the [VLE packages page](wiki/VLE Packages).
 
 Note that before vle-1.1, packages are used only for models 
 (see [older or alternative versions](#wiki-olderversions) for more information.
