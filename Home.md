@@ -10,3 +10,13 @@ Details are given to users in order to upgrade form one version to another:
 * [from vle-1.0.3 to vle-1.1](wiki/Upgrade-from-vle-1.0.3-to-vle-1.1)
 
 ### Change log
+
+TODO
+
+### Bug reports
+
+See the page [write patchs](wiki/patchs)
+
+### Todo list
+
+See the [Roadmap](wiki/roadmap)
