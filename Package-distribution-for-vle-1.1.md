@@ -9,7 +9,7 @@ The content of a distribution should have the following structure.
       └─ mypkg2.tar.bz2        ; the 2nd package of the distribution
       └─ ...
 
-The <tt>packages.pkg</tt> is simply the concatenation of the <tt>Description.txt<tt> files of the packages contained into the distribution (see [VLE packages page](VLE Packages for vle 1.1)). For example:
+The <tt>packages.pkg</tt> is simply the concatenation of the <tt>Description.txt</tt> files of the packages contained into the distribution (see [VLE packages page](VLE Packages for vle 1.1)). For example:
 
 
      Package: mypkg1
