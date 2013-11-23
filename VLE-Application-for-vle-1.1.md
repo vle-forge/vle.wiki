@@ -82,3 +82,7 @@ The command gives the packages that have been found and the URL where they are s
 
 Finally you can install the package with the command `vle -R install vle.output` this will download into a temporary directory the package source and launch the compilation processes described into the _package_ mode. 
 
+### The _configuration_ mode 
+
+The _configuration_ mode  <tt>vle -C</tt> is a feature that allows you to update values of the [vle.conf file](VLE-configuration-file-for-vle-1.1). It is provided so that users do not edit the vle.conf file  
+directly.
