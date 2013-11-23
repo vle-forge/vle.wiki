@@ -27,7 +27,7 @@ The difference preferences are listed below :
     vle.daemon.hosts=localhost
     vle.daemon.ports=8001
     vle.daemon.processes=1
-    vle.packages.build=cmake --build '%1%'  --target all -- -j4
+    vle.packages.build=cmake --build '%1%'  --target all
     vle.packages.clean=cmake --build '%1%' --target clean
     vle.packages.configure=cmake -DCMAKE_INSTALL_PREFIX='%1%' -DWITH_DOC=OFF -DWITH_TEST=ON -DWITH_WARNINGS=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
     vle.packages.install=cmake --build '%1%' --target install
@@ -43,6 +43,7 @@ The difference preferences are listed below :
 There are two possibilities for modifying the preferences :
 * you can directly edit the vle.conf file, or
 * you can use the [vle CLI](VLE-Application-for-vle-1.1) in _configuration_ mode. For example, the command 
+
 <tt>vle -C gvle.editor.font=Monospace 9</tt> will modify the font of the [gvle editor](GVLE-Application-for-vle-1.1).  
 
 To reset the preferences, simply remove the vle.conf file and call <tt>vle --restart</tt> from the CLI.
@@ -53,7 +54,7 @@ The preferences that starts with <tt>gvle.*</tt> stands for graphical preference
 
 ### The packages preferences
 
-The package preferences are essentially preferences for the building process of packages. 
-For example if you want to use parallel buils of make you can call (in this example using  
- 
+The package preferences are essentially preferences for the building process of [packages](VLE-Packages-for-vle-1.1). For example if you want to use parallel buils of 'make' you can call (in this example using 3 threads) :
+  
+    vle -C  vle.packages.build=cmake --build '%1%'  --target all -- -j3
 
