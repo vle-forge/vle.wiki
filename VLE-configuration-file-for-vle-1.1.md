@@ -46,6 +46,7 @@ There are two possibilities for modifying the preferences :
 
 <tt>vle -C gvle.editor.font=Monospace 9</tt> will modify the font of the [gvle editor](GVLE-Application-for-vle-1.1).  
 
+In these two cases, the modification can lead to dysfunctions  of vle. 
 To reset the preferences, simply remove the vle.conf file and call <tt>vle --restart</tt> from the CLI.
 
 ### The gvle preferences
@@ -54,7 +55,14 @@ The preferences that starts with <tt>gvle.*</tt> stands for graphical preference
 
 ### The packages preferences
 
-The package preferences are essentially preferences for the building process of [packages](VLE-Packages-for-vle-1.1). For example if you want to use parallel buils of 'make' you can call (in this example using 3 threads) :
+The package preferences (starting with <tt>vle.packages.*</tt>) are essentially preferences for the building process of [packages](VLE-Packages-for-vle-1.1). For example if you want to use parallel buils of 'make' you can call (in this example using 3 threads) :
   
     vle -C  vle.packages.build=cmake --build '%1%'  --target all -- -j3
+
+### The remote preferences
+
+The remote preferences (starting with <tt>vle.remote.*</tt>) are the preferences related to the remote features of vle. You can for example add remote URL pointing to a [package distribution](Package-distribution-for-vle-1.1) with setting the preference :
+    vle.remote.url=http://www.vle-project.org/pub/1.1,http:/mydistribution/
+Be carefull to add only urls that you trust in.
+
 
