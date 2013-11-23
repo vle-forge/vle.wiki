@@ -1,4 +1,4 @@
-The VLE home directory contains bianrioes of packages, configuration file and log files. You should not directly this directory unless you know what you are doing. It has the following hierarchy:
+The VLE home directory contains bianries of packages, configuration file and log files. You should not directly this directory unless you know what you are doing. It has the following hierarchy:
 
     $VLE_HOME 
        ├─ pkgs-1.1       ; the directory of VLE's packages
