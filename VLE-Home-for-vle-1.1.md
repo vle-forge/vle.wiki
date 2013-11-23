@@ -3,7 +3,7 @@ The VLE home directory contains bianries of packages, configuration file and log
     $VLE_HOME 
        ├─ pkgs-1.1       ; the directory of VLE's packages
        │   └─ vle.output ; an example of package: vle.output.
-       │   └─ firemanqss ; another example of package: mypackage.
+       │   └─ mypackage  ; another example of package: mypackage.
        │   
        └─ vle.log        ; log of previous execution of VLE
        └─ rvle.log       ; log of previous execution of rvle
