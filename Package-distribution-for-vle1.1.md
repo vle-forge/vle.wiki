@@ -1,1 +1,0 @@
-VLE offers the possibility to define its own distribution of packages.
