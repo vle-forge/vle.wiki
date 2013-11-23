@@ -29,7 +29,7 @@ VLE provides port to other languages R, python. Works around matlab and java por
 
 The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should not modify directly this directory unless you know what you are doing.
 
-### Relaese highlights
+### Release highlights
 
 * From VLE 1.1, the extension (FSA, Petri net, Difference Equation, etc.) are provided into packages. A package can provides simulators, data, documentation, headers and static libraries. A package can depends of another package to be build and to be use at runtime of the simulation.
 * The package can now be installed from remote repositories with the command line interface or via GVLE. Packages and thiers build dependencies and runtime dependencies are automatically downloaded and builded.
