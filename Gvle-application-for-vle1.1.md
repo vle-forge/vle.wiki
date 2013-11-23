@@ -1,1 +1,0 @@
-GVLE is the sui interface to VLE for designing models. It is based on gtkmm.
