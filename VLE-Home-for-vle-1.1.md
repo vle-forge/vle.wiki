@@ -17,7 +17,7 @@ VLE_HOME refers to the location of the VLE home directory. It can be set using t
 
 #### The content of pkgs-1.1 environment variable
 
-The packages in </tt>VLE_HOME/pkgs-1.1</tt> are binaries of packages, they are automatically placed into this directory once a source package have been compiled. To compile a package see the [VLE application](VLE-application-for-vle1.1) and more precisely the commands <tt>configure</tt> and <tt>build</tt> in package mode.
+The packages in </tt>VLE_HOME/pkgs-1.1</tt> are binaries of packages, they are automatically placed into this directory once a source package is built. To compile a package see the [VLE application](VLE-application-for-vle1.1) and more precisely the commands <tt>configure</tt> and <tt>build</tt> in package mode.
 
 #### The configuration file
 
