@@ -67,4 +67,17 @@ If you want to remove the binaries of your application you can use `vle -P mypac
 
 If you want to produce a compressed archive of your package in order to share it with others, you can call the command `vle -P mypackage package`.
 
+### The _remote_ mode 
+
+The _remote_ mode of vle application `vle -R mypackage` is used to download or install packages that are available in [distributions](Package-distribution-for-vle-1.1). It is an experimental feature available since vle-1.1. One can declare new remote distributions by adding remote URL into the [vle.conf file](VLE-configuration-file-for-vle-1.1). By default, there is the [VLE distribution](VLE-Package-distribution-for-vle-1.1). A typical use case of these commands is :
+
+First you can update the state of your local packages with `vle -R update`. This command modifies the <tt>pkgs-1.1/local.pkg</tt> and <tt>pkgs-1.1/remote.pkg</tt> located into the [VLE_HOME](VLE-Home-for-vle-1.1). The first one lists the packages installed on your computer, the second lists the packages available for installation. They have the same format as the <tt>packages.pkg</tt> file of [distribution](Package-distribution-for-vle-1.1). the update command will also gives the packages for which there are ew updates on the remote distributions.
+
+Then ou can search for a particular remote package to install. For example, to search for the package <tt>vle.output</tt> distributed by the [VLE distribution](VLE-Package-distribution-for-vle-1.1), you can use the command (eg. on windows):   
+    C:\>c:\vle-1.1\bin\vle -R search vle.output
+    Found remote packages:
+    vle.output       from http://www.vle-project.org/pub/1.1
+The command gives the packages that have been found and the URL where they are stored.
+
+Finally you can install the package with the command `vle -R install vle.output` this will download into a temporary directory the package source and launch the compilation processes described into the _package_ mode. 
 
