@@ -1,4 +1,3 @@
-
 The key, in command line interface:
 
  vle -P name_of_the_directory [command] files ....
