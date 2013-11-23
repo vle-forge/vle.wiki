@@ -43,7 +43,17 @@ The difference preferences are listed below :
 There are two possibilities for modifying the preferences :
 * you can directly edit the vle.conf file, or
 * you can use the [vle CLI](VLE-Application-for-vle-1.1) in _configuration_ mode. For example, the command 
-<tt>vle -C gvle.editor.font=Monospace 9</tt> will modify the font of the [gvle edito](GVLE-Application-for-vle-1.1).  
+<tt>vle -C gvle.editor.font=Monospace 9</tt> will modify the font of the [gvle editor](GVLE-Application-for-vle-1.1).  
 
-### How to reset the preferences.
-Simply remove the vle.conf file and call <tt>vle --restart</tt> from the CLI.
+To reset the preferences, simply remove the vle.conf file and call <tt>vle --restart</tt> from the CLI.
+
+### The gvle preferences
+
+The preferences that starts with <tt>gvle.*</tt> stands for graphical preferences of [gvle](GVLE-Application-for-vle-1.1). The gvle application provides tools to modify them, but you can directly set these preferences.
+
+### The packages preferences
+
+The package preferences are essentially preferences for the building process of packages. 
+For example if you want to use parallel buils of make you can call (in this example using  
+ 
+
