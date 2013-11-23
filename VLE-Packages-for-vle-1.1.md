@@ -3,13 +3,6 @@ Packages in VLE are autonomous projects which gather for example source code of 
 ### Example of a package hierarchy
 
     $mypackage
-       |─ Authors.txt           ; a Authors file  
-       |─ CMakeCPack.cmake      ; CMake packaging script
-       |─ CMakeLists.txt        ; a root CMakeFile
-       |─ Description.txt       ; a Description file 
-       |─ License.txt           ; a Licence file 
-       |─ News.txt              ; a News file 
-       |─ Readme.txt            ; a Readme file
        |─ buildvle/             ; the compilation directory, it should not be directly modified
        |─ cmake/                ; cmake scripts
        |─ data/                 ; data of your package
@@ -17,10 +10,18 @@ Packages in VLE are autonomous projects which gather for example source code of 
        |─ exp/                  ; experience, ie. vpz, of your package
        │   └─ CMakeLists.txt    ; CMake file of the directory exp
        │   └─ mymodel.vpz       ; your experiment (vpz file)
-       | src/                   ; directory of the source code
+       |─ src/                   ; directory of the source code
        │   └─ CMakeLists.txt    ; CMake file of the directory src
        │   └─ mydynamics.cpp    ; cpp code for your dynamics (DEVS atomic model)
        |─ test/                 ; directory containing the unit tests for your package
+       └─ Authors.txt           ; a Authors file  
+       └─ CMakeCPack.cmake      ; CMake packaging script
+       └─ CMakeLists.txt        ; a root CMakeFile
+       └─ Description.txt       ; a Description file 
+       └─ License.txt           ; a Licence file 
+       └─ News.txt              ; a News file 
+       └─ Readme.txt            ; a Readme file
+
       
 
 A package or project in VLE have several directory and sub-directory. Although all files have their importance we will detail only the most important. 
