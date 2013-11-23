@@ -1,1 +1,1 @@
-coucou
+coucou [[TOC]]
