@@ -1,3 +1,61 @@
+The <tt>vle</tt> application is the CLI (command line interface) of the VLE project.
+To acces to this application :
+* On Linux/Unix, simply type the command ``vle --help`` in a terminal. The CLI vle has to be into the <tt>PATH</tt>.
+* On Windows, open a command interpreter (application 'cmd') and type the absolute path to the vle lbinary location e.g. : ``c:\vle-1.1\bin\vle --help``. By default vle is not set into the path, otherwise the command ``vle --help`` should work
+
+
+### The help message 
+
+The command ``vle --help`` should produce the following message.
+
+    -h [ --help ]               Produce help message
+    -v [ --version ]            Print version string
+    --infos                     Informations of VLE
+    --restart                   Remove configuration file of VLE
+    --list                      Show the list of installed package
+    --log-file                  Trace of simulation(s) are reported to the
+                              standard file ($VLE_HOME/vle.log
+  --log-stdout                Trace of the simulation(s) are reported to the
+                              standard output
+  -m [ --manager ]            Use the manager mode to run experimental frames
+  -o [ --processor ] arg (=1) Select number of processor in manager mode [>= 0]
+  -V [ --verbose ] arg (=0)   Verbose mode 0 - 3. [default 0]
+                              0 no trace and no long exception
+                              1 small simulation trace and long exception
+                              2 long simulation trace
+                              3 all simulation trace
+  -P [ --package ] arg        Select package mode,
+                                package name [options]...
+                              vle -P foo create: build new foo package
+                              vle -P foo configure: configure the foo package
+                              vle -P foo build: build the foo package
+                              vle -P foo test: start a unit test campaign
+                              vle -P foo install: install libs
+                              vle -P foo clean: clean up the build directory
+                              vle -P foo rclean: delete binary directories
+                              vle -P foo package: build packages
+                              vle -P foo all: build all depends of foo package
+                              vle -P foo depends: list depends of foo package
+                              vle -P foo list: list vpz and library package
+  -R [ --remote ] arg         Select remote mode,
+                                remote [command] [packages]...
+                              vle -R update: update the database
+                              vle -R search expression: search in database
+                              vle -R local_search expression: search in local
+                              vle -R install package: install package
+                              vle -R source package: download source package
+                              vle -R show package: show package in database
+                              vle -R localshow package: show package in local
+  -C [ --config ] arg         Select configuration mode,
+                                config variable value
+                              Update the vle.conf configuration file. Assign
+                              `value' to the `variable'
+                              vle -C vle.author me
+                              vle -C gvle.editor.font Monospace 10
+
+
+
+
 The key, in command line interface:
 
  vle -P name_of_the_directory [command] files ....
