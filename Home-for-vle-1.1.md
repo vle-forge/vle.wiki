@@ -62,11 +62,22 @@ Operating Systems supported by VLE are Linux/Unix and Windows. Compilers used to
 
 ### Requirements
 
-The dependencies of VLE are : 
+For the VFL (VLE Foundation Libraries) API :
 
-* c++ compiler g++
-* CMake cross plateform make
-* boost libraries (date-time, serialization, filesystem, test, thread, program-options, regex, chrono, asio) 
-* gtkmm libraries
-* libarchive
+      glibmm (>= 2.22)
+      libxml2 (>= 2.8)
+      libarchive (>= 2.0)
+      boost (>= 1.41)
+      cmake (>= 2.8.0)
+      make (>= 1.8)
+      c++ compiler (gcc >= 4.4, clang >= 3.1, intel icc (>= 11.0)
+
+For the MPI command line:
+
+      Any MPI 2 library as OpenMpi, mpich
+
+For the GUI:
+
+      gtkmm (>= 2.22.0)
+
 
