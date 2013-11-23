@@ -281,9 +281,9 @@ For windows 32 bits, execute the .reg file:
 For windows 64 bits, execute the .reg file:
 
     Windows Registry Editor Version 5.00
-   [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\VLE Development Team\VLE 1.1.0]
-   @="z:\\install"
-   "path"="Z:\\install"
+    [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\VLE Development Team\VLE 1.1.0]
+    @="z:\\install"
+    "path"="Z:\\install"
 
 
 
