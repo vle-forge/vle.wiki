@@ -4,14 +4,14 @@ This is the home page for technical documentation of vle-1.1. For the other vers
 You can get vle from :
 * binaries that are distributed on the [vle-project download page](http://www.vle-project.org/wiki/VLE-1.1). 
 Installation process is given on the download page.
-* or from sources : see [this page](Get-vle-from-sources-for-vle1.1)
+* or from sources : see [this page](Get-vle-from-sources-for-vle-1.1)
 
 ### External documentation
 * see the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/)
 
 ### Applications 
 
-VLE provides three applications : [vle](vle-application-for-vle1.1), [gvle](gvle-application-for-vle1.1) and [mvle](mvle-application-for-vle-1.1). ``vle`` is required to simulate the models, ``gvle`` is the gui interface for dsigning models and ``mvle`` is required to use mpi for parallelising simulations. Note that a mpi library should be available for building ``mvle`` (see [install page](Get-vle-from-sources-for-vle1.1))
+VLE provides three applications : [vle](vle-application-for-vle-1.1), [gvle](gvle-application-for-vle-1.1) and [mvle](mvle-application-for-vle-1.1). ``vle`` is required to simulate the models, ``gvle`` is the gui interface for dsigning models and ``mvle`` is required to use mpi for parallelising simulations. Note that a mpi library should be available for building ``mvle`` (see [install page](Get-vle-from-sources-for-vle-1.1))
 
 ### VLE packages and distribution
 
