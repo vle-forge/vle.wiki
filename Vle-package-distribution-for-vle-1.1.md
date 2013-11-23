@@ -1,1 +1,0 @@
-VLE provides its own packages distribution (see [Package Distribution](package-distribution-for-vle1.1)).
