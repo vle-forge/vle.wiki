@@ -25,14 +25,14 @@ The modeling extension and tools developped by the VLE development team are thus
 
 VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](wiki/rvle for vle 1.1) and [pyvle](wiki/pyvle for vle 1.1)
 
+### VLE home
+
+The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should not modify directly this directory unless you know what you are doing.
+
 ### Compiler support
 Operating Systems supported by VLE are Linux/Unix and Windows. Compilers used to build VLE and VLE Packages are :
 * g++ on Linux/Unix
 * mingw on windows
-
-### VLE home
-
-The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should not modify directly this directory unless you know what you are doing.
 
 ### Requirements
 
