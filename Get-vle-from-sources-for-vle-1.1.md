@@ -68,10 +68,29 @@ Or the source archive :
      make
      make install 
 
+### <a name="debpackage" /> Building a Deb package (Ubuntu or Debian).
+
+Rather than installing directly the binaries and include, you can buil a debian package. Replace :
+
+     make
+     make install 
+   
+with :
+
+     make
+     cpack -G DEB
+     sudo  dpkg -i vle-1.1-Linux-i686.deb
+
+### <a name="buildingoptions" /> Building options.
+
+The examples of buildings process that are given above can be changed by passing other arguments to cmake :
+* ``-DWITH_MPI`` : if OFF , the mpi application ``mvle`` will not be built, if ON it will require that mpi is intalled on your computer. 
+* ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
+* ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
+
 ### Build on Win32 (not recommended)
 
 You should consider using the binaries of vle.
-In a cmd
 
 1) Declare a build environment
 
@@ -161,25 +180,110 @@ In a cmd
        cpack.exe -G NSIS
        set PATH=%OLDPATH%
 
+### Build for Win32 : cross compilation with MXE (not recommended, deprecated)
 
+You should consider using the binaries of vle.
 
-### <a name="debpackage" /> Building a Deb package (Ubuntu or Debian).
+We use the [MXE Environment](http://mxe.cc/) to build the Windows 32 bits binaries.
 
-Rather than installing directly the binaries and include, you can buil a debian package. Replace :
-
+     # Settings the MXE environment
+     export MXEENV=/cross/env
+     export VLEENV=/cross/env/vle
+ 
+     cd $MXEENV
+ 
+     # Install the dependencies
+     aptitude install -R autoconf automake bash bison bzip2 \
+                     flex gettext git g++ intltool \
+                     libtool libltdl-dev openssl libssl-dev \
+                     libxml-parser-perl make patch perl \
+                     pkg-config scons sed unzip wget \
+                     xz-utils yasm
+ 
+     # download the latest version of CMake and remove the installed version.
+     wget http://www.cmake.org/files/v2.8/cmake-2.8.9.tar.gz
+     tar zxf cmake-2.8.9.tar.gz
+     cd cmake-2.8.9
+     ./booststrap && make -j 2 && sudo make install
+ 
+     # Build the cross compilation environment
+     cd $MXEENV
+     git clone -b stable https://github.com/mxe/mxe.git
+     cd mxe
+ 
+     # Cross compile the dependencies of VLE
+     make gcc JOBS=2
+     make gtkmm2 JOBS=2
+     make libxml2 JOBS=2
+     make gtksourceviewmm2 JOBS=2
+     make boost JOBS=2
+     make libarchive JOBS=2
+     make curl JOBS=2
+     make pthreads JOBS=2
+ 
+     # Assign environment variables to build VLE
+     export PATH=$MXEENV/mxe/usr/bin:$PATH
+     export PKG_CONFIG_PATH=/
+     export PKG_CONFIG_PATH_i686_pc_mingw32=$MXEENV/mxe/usr/lib/pkgconfig
+     export BOOST_ROOT=$MXEENV/mxe/usr/i686-pc-mingw32
+     export BOOST_INCLUDEDIR=$MXEENV/mxe/usr/i686-pc-mingw32/include
+     export BOOST_lIBRARYDIR=$MXEENV/mxe/usr/i686-pc-mingw32/lib
+ 
+     # Cross compile pkg-config
+     cd $MXEENV
+     wget http://pkgconfig.freedesktop.org/releases/pkg-config-0.27.1.tar.gz
+     tar zxf pkg-config-0.27.1.tar.gz
+     cd pkg-config-0.27.1
+     ./configure --enable-static --disable-shared --host=i686-pc-mingw32 --prefix=$MXEENV/install
      make
-     make install 
-   
-with :
+     make install
+ 
+     # Cross compile VLE
+     cd $MXEENV
+     git clone git://github.com/vle-forge/vle.git
+ 
+     mkdir $MXEENV/build
+     cd $MXEENV/build
+     cmake -DCMAKE_BUILD_TYPE=Debug \
+         -DBoost_USE_STATIC_LIBS=ON \
+         -DBoost_USE_MULTITHREADED=ON \
+         -DBoost_USE_STATIC_RUNTIME=OFF \
+         -DWITH_MPI=OFF \
+         -DWITH_TEST=OFF \
+         -DBUILD_SHARED_LIBS=OFF \
+         -DMXE_PATH=$MXEENV/mxe/usr/i686-pc-mingw32 \
+         -DPKG_CONFIG_EXE_PATH=$MXEENV/install/bin \
+         -DCMAKE_TOOLCHAIN_FILE=$MXEENV/mxe/usr/i686-pc-mingw32/share/cmake/mxe-conf.cmake \
+         -DCMAKE_INSTALL_PREFIX=$MXEENV/install \
+         $VLEENV
+     make VERBOSE=1 -j 2 && make install
 
-     make
-     cpack -G DEB
-     sudo  dpkg -i vle-1.1-Linux-i686.deb
 
-### <a name="buildingoptions" /> Building options.
+To complete the compilation process, use one of the two solutions.
 
-The examples of buildings process that are given above can be changed by passing other arguments to cmake :
-* ``-DWITH_MPI`` : if OFF , the mpi application ``mvle`` will not be built, if ON it will require that mpi is intalled on your computer. 
-* ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
-* ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
+For users (recommended), generate a windows installer which can be exuted 
+
+         cpack -G NSIS
+
+For developpers only, we rely on a shared directory (in this example: /cross/shared) between the linux host  and a windows virtual machine drive (in this example: z:). 
+
+        ln -s  $MXEENV/install /cross/shared
+
+On the windows virtual machine, one has to set the registry key used by vle:
+
+For windows 32 bits, execute the .reg file:
+
+    Windows Registry Editor Version 5.00
+    [HKEY_LOCAL_MACHINE\SOFTWARE\VLE Development Team\VLE 1.1.0]
+    @="z:\\install"
+    "path"="Z:\\install"
+
+For windows 64 bits, execute the .reg file:
+
+    Windows Registry Editor Version 5.00
+   [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\VLE Development Team\VLE 1.1.0]
+   @="z:\\install"
+   "path"="Z:\\install"
+
+
 
