@@ -21,4 +21,4 @@ The packages in </tt>VLE_HOME/pkgs-1.1</tt> are binaries of packages, they are a
 
 #### The configuration file
 
-The [vle.conf](VLE-configuration-file-for-vle-1.1) contains the global settings for VLE. It allows for example to give the number of threads when building a package, or giving remote URL for downloading and installing packages.
+The [vle.conf file](VLE-configuration-file-for-vle-1.1) contains the global settings for VLE. It allows for example to give the number of threads when building a package, or giving remote URL for downloading and installing packages.
