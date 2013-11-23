@@ -1,4 +1,8 @@
-The VLE configuration 
+The VLE configuration file provides preferences that users can set.
+You can find this file into the [VLE_HOME directory](VLE-Home-for-vle-1.1) : <tt>VLE_HOME/vle.conf</tt>.
+There are shared for all the projects on your computer.
+Each line represents one preference, the format is the following <tt>variable=value</tt> 
+The difference preferences are listed below : 
 
     gvle.editor.auto-indent=1
     gvle.editor.font=Monospace 10
@@ -33,3 +37,13 @@ The VLE configuration
     vle.remote.proxy_ip=
     vle.remote.proxy_port=
     vle.remote.url=http://www.vle-project.org/pub/1.1
+
+### How to modify the preferences.
+
+There are two possibilities for modifying the preferences :
+* you can directly edit the vle.conf file, or
+* you can use the [vle CLI](VLE-Application-for-vle-1.1) in _configuration_ mode. For example, the command 
+<tt>vle -C gvle.editor.font=Monospace 9</tt> will modify the font of the [gvle edito](GVLE-Application-for-vle-1.1).  
+
+### How to reset the preferences.
+Simply remove the vle.conf file and call <tt>vle --restart</tt> from the CLI.
