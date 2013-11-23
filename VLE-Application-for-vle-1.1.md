@@ -53,21 +53,21 @@ The command ``vle --help`` should produce the following message.
                                 vle -C vle.author me
                                 vle -C gvle.editor.font Monospace 10
   
+### The _package_ mode 
+
+The _package_ mode of vle application `vle -P mypackage` is used to manipulate packages. A typical use case of these commands is :
+
+First you can generate a template package in the current directory with `vle -P mypackage create`. You can use any name for your package, if it is not already used. The directory created has the structure detailed into [this page](VLE-Packages-for-vle-1.1). Then you could configure and build the package `vle -P mypackage configure build`. The configure command actually calls <tt>cmake</tt> in order to initiate the compilation process. A directory <tt>mypackage/buildvle</tt> is then created. The build command will call <tt>make all</tt> and <tt>make install</tt>. The binaries are installed into the [VLE_HOME](VLE-Home-for-vle-1.1) : more precisely into <tt>VLE_HOME/pkgs-1.1/mypackage</tt>.  
+
+Then you can start modeling (creating/modifying VPZ and cpp files) by using the [gvle application](GVLE-Application-for-vle-1.1). Before simulating, you have to call compiling processes (commands configure and build).
+
+You can now simulate your models calling `vle -P mypackage mymodel.vpz`. It will call the simulation of the model  <tt>VLE_HOME/pkgs-1.1/mypackage/exp/mymodel.vpz</tt>. The output files (if there are some) are produced into the current directory.
+
+If you want to remove the binaries of your application you can use `vle -P mypackage clean` or `vle -P mypackage clean. The first one will remove the directory <tt>mypackage/buildvle</tt>. The second one will remove the directory <tt>VLE_HOME/pkgs-1.1/mypackage</tt>. If you prefer, you can instead use your file explorer directly  in order to remove those directories.
+
+ 
 
 
-
-The key, in command line interface:
-
- vle -P name_of_the_directory [command] files ....
-
-Commands are:
-* ''<tt>create</tt>'' to build a new package in the <tt>VLE_HOME/pkgs</tt>
-* ''<tt>configure</tt>'' try to run the CMake program in your package.
-* ''<tt>build</tt>'' try to compile your package.
-* ''<tt>test</tt>'' try the unit test of your package if they exist.
-* ''<tt>packages</tt>'' try to build source and binary Zip of your package.
-* ''<tt>depends</tt>'' show the depends of your packages.
-* ''<tt>list</tt>'' lists all Vpz and plugins of your packages.
 
 * vle -P firemanqss configure
 ** execute in the build directory, the cmake command.
