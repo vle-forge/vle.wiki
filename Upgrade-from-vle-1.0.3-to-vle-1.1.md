@@ -24,6 +24,26 @@ c) Replace the file ``mypkg/src/CMakeLists.txt`` with the file here https://gith
        DeclareFsaDynamics(MymodelFsa "MymodelFsa.cpp")
 
 
+2) Update the cpp files into ``mypkg/src/``
+
+a)  replace macros ``DECLARE_NAMED_DYNAMICS`` with ``DECLARE_DYNAMICS``. Only one dynamic can be defined into a library. If you have more than one of these macro (for example also ``DECLARE_DYNAMICS_DBG``), you should split them into different cpp files and declare as many as dynamics as those files (see 1.c).
+
+b) if the dynamic uses the random number generator ``utils::Rand``, it has to be declared as a class member of the dynamic because PRNG is not provided at the level of the simulation. So add a class member to your dynamic.
+
+       #include <vle/utils/Rand.hpp>
+       ...
+       vle::utils::Rand mrand;
+
+c) replace all occurences of  ``vle::devs::Time::infinity`` with ``vle::devs::infinity``.
+
+d) many includes have changed : no more global include for value, utils, devs ... For example :
+
+replace ``#include <vle/value.hpp>`` with ``#include <vle/value/Matrix.hpp>`` if you intend to use matrices. 
+   
+replace ``#include<vle/utils.hpp>`` with ``#include <vle/utils/DateTime.hpp>`` iy you need to convert dates 
+
+This is also true for extensions, which are now part of packages : For example, replace ``#include <vle/extension/DifferenceEquation.hpp>``  with ``#include <vle/extension/difference-equation/Multiple.hpp>``.
+ 
 
 
  
