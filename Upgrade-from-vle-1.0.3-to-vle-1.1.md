@@ -44,7 +44,7 @@ replace ``#include<vle/utils.hpp>`` with ``#include <vle/utils/DateTime.hpp>`` i
 
 This is also true for extensions, which are now part of packages : For example, replace ``#include <vle/extension/DifferenceEquation.hpp>``  with ``#include <vle/extension/difference-equation/Multiple.hpp>``.
  
-
+e) replace the call to ``output.addEvent(evt)`` by ``output.push_back(evt)`` (mainly in Decision extension) 
 
  
  
