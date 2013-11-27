@@ -46,7 +46,18 @@ This is also true for extensions, which are now part of packages : For example, 
  
 e) replace the call to ``output.addEvent(evt)`` by ``output.push_back(evt)`` (mainly in Decision extension) 
 
- 
- 
+3) Update the vpz files into  ``mypkg/src/``
 
+a) using a text editor, remove the xml tag for replicas, rmove a line which looks like : 
+
+      <replicas seed="581869302" number="1" /> 
+
+b) update the output tag to point output plugins to vle.output ; e.g : replace 
+
+      <output name="vueHorloge" location="" format="local" plugin="file" > 
+with
+
+      <output name="vueHorloge" location="" format="local" package="vle.output" plugin="file" >
+
+c) update the dynamics : set the name of the package and the library. The tag "Model" is no more used because there is only one dynamic by library 
  
