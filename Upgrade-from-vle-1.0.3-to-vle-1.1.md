@@ -1,5 +1,9 @@
 ### Install vle 1.1
-TODO
+
+On linux: install missing packages see [the building from source page](Get-vle-from-sources-for-vle-1.1). Then install from sources.
+
+
+On Win32, remove the ``Mingw`` and ``CMake`` software since they are now embedded into VLE, unless you use it for other applications. And install vle-1.1.
 
 ### Upgrade your package developped under vle-1.0.3
 
