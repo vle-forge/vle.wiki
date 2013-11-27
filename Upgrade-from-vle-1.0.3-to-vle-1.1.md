@@ -1,4 +1,4 @@
-### Upgrad vle to vle 1.1
+### Upgrade vle to vle 1.1
 
 On linux: install missing packages, see the [building from source page](Get-vle-from-sources-for-vle-1.1). Then install from sources.
 
