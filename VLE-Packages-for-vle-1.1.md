@@ -4,7 +4,7 @@ Packages in VLE are autonomous projects which gather for example source code of 
 
     $mypackage
        |─ buildvle/             ; the compilation directory, 
-       |                         ;it should not be directly modified
+       |                        ; it should not be directly modified
        |─ cmake/                ; cmake scripts
        |─ data/                 ; data of your package
        |─ doc/                  ; documentation of your package
