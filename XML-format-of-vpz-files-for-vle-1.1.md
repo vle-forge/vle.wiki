@@ -118,9 +118,11 @@ Paramétrage du greffons de sortie.
         <view name="viewA" type="timed|event|finish" output="outputa" timestep="0.5" />
 
 Three values are possible for the type : "timed|event|finish"
-* timed : observation is called at each timestep.
-* event : observation is called afetr each DEVS transition (parameter timestep is useless)
-* finish : observation is called on ly once at the end of simulation (parameter timestep is useless)
+<ol>
+<li>timed : observation is called at each timestep.</li>
+<li>event : observation is called afetr each DEVS transition (parameter timestep is useless)</li>
+<li>finish : observation is called on ly once at the end of simulation (parameter timestep is useless)</li>
+</ol>
 
 
            </views>
