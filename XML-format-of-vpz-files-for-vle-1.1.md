@@ -1,9 +1,5 @@
-
 The '''VPZ''' uses a DTD (''Document Type Definition'') to define the syntax:
-* http://www.vle-project.org/vle-0.8.0.dtd
-* http://www.vle-project.org/vle-0.7.0.dtd
-* http://www.vle-project.org/vle-0.6.0.dtd
-* http://www.vle-project.org/vle-0.5.0.dtd
+* http://www.vle-project.org/vle-1.1.0.dtd
 
 === Description of the VPZ ===
 
