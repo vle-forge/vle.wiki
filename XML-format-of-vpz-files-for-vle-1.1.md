@@ -6,7 +6,8 @@ The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://
 
 Below is the declaration of the use of the vle DTD.
 
-    <!DOCTYPE vle_project PUBLIC "-//VLE TEAM//DTD Strict//EN" "http://www.vle-project.org/vle-1.1.0.dtd">
+    <!DOCTYPE vle_project PUBLIC "-//VLE TEAM//DTD Strict//EN"
+      "http://www.vle-project.org/vle-1.1.0.dtd">
     <vle_project author="..." date="..." version="...">
     <structures>
       <model name="topmodel" type="coupled">
@@ -19,7 +20,8 @@ Below is the declaration of the use of the vle DTD.
           <port name="..." />
         </out>
         <submodels>
-          <model name="a" type="atomic" dynamics="dynamicA" conditions="conditionA" observables="obsA">
+          <model name="a" type="atomic" dynamics="dynamicA"
+                 conditions="conditionA" observables="obsA">
 
 Submodels are possibly couple models or atomic models and are used to represent DEVS model hierarchy. 
 Thus, the model 'a' is a submodel of 'topmodel' and is an atomic model. In VLE we use the syntax 'topmodel::a' to refer to this dub model.
@@ -54,7 +56,7 @@ Thus, the model 'a' is a submodel of 'topmodel' and is an atomic model. In VLE w
     </structures>
     <dynamics>
 
-Here is the list of dynamics used into the structure defined above. They are C++ plugins and provide the dynamics behavior of atomic models (DEVS functions of atomic model). To write such dynamic, you have to define classes that inherits ``class MyDyn : puble vle::dev::Dynamics`` and add the macro ``DECLARE_DYNAMICS(MyDyn)`` in the end of your cpp file. 
+Here is the list of dynamics used into the structure defined above. They are C++ plugins and provide the dynamics behavior of atomic models (DEVS functions of atomic model). To write such dynamic, you have to define a C++ classe (ie MyDyn) ``vle::dev::Dynamics`` and add the macro ``DECLARE_DYNAMICS(MyDyn)`` in the end of your cpp file. 
 
       <dynamic name="dynamicA" library="libcounter" location="host:port"/>
       <dynamic name="dynamicB" library="big" model="toto" />
