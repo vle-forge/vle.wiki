@@ -25,7 +25,7 @@ Packages in VLE are autonomous projects which gather for example source code of 
 
       
 
-A package or project in VLE have several directory and sub-directory. Although all files have their importance we will detail only the most important. 
+A package or project in VLE have several directories and sub-directories. Although all files have their importance we will detail only the most important. 
 
 ### The VPZ files into the exp directory (eg. mymodel.vpz)
 
