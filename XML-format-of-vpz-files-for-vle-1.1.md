@@ -1,4 +1,4 @@
-The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations and some 
+The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations. You should not modifyVPZ files unless you know what you are doing. [GVLE]  (GVLE-Application-for-vle-1.1) is the GUI application for editing these files.
 
 Table of content:
 * [Example of a VPZ file] (#wiki-vpzexample)
@@ -135,54 +135,51 @@ VLE provides a set of classes for representing data in a polymorphic way. All th
 * vle::value::Integer (encapsulate a C++ long integer) :
     
     
-     <integer>10</integer>
+       ``<integer>10</integer>``
     
 * vle::value::Double (encapsulate a C++ double):
 
-     <double>20.003</double>
+      ``<double>20.003</double>``
 
 * vle::value::Boolean (encapsulate a C++ bool):
 
-     <boolean>true</boolean>
-     <boolean>1</boolean>
+      ``<boolean>true</boolean>
+      <boolean>1</boolean>``
 
-*vle::value::String (encapsulate a C++ std::string):
+* vle::value::String (encapsulate a C++ std::string):
 
-     <string>this is a string.</string>
+     ``<string>this is a string.</string>``
 
 * vle::value::Table: a 2 dimension array of real (encapsulate a C++ boost::multi_array < 2, double >):
-     
-     <table width="4" height="2"> 0 1 2 3 4 5 6 7 </table>
 
-*vle::value::Tuple: a 1 dimension array of real (encapsulate a C++ std::vector < double >):
+    ``<table width="4" height="2"> 0 1 2 3 4 5 6 7 </table>``
 
-     <tuple> 1 2 3 4 5 6 7 8 9 10 11 12 </tuple>
+* vle::value::Tuple: a 1 dimension array of real (encapsulate a C++ std::vector < double >):
 
-*vle::value::Value: a 1 dimmension array of values (encapsulates a std::vector < Value* >):
+     ``<tuple> 1 2 3 4 5 6 7 8 9 10 11 12 </tuple>``
 
-     <set>
+* vle::value::Value: a 1 dimmension array of values (encapsulates a std::vector < Value* >):
+     ``<set>
        <string>totot</string>
        <integer>123</integer>
-     </set>
+     </set>``
 
-*vle::value::Map: a dictionary (encapsulates a std::map < std::string, Value* >):
-
-     <map>
+* vle::value::Map: a dictionary (encapsulates a std::map < std::string, Value* >):
+     ``<map>
        <key name="tutu"><integer>123</integer></key>
        <key name="tata"><double>123.654987</double></key>
-     </map>
+     </map>``
 
-*vle::value::Matix: a 2 dimension array of values (encapsulate boost::multi_array < 2, Value* >):
-
-     <matrix rows="" columns="" rowmax="" columnmax=""
+* vle::value::Matix: a 2 dimension array of values (encapsulate boost::multi_array < 2, Value* >):
+     ``<matrix rows="" columns="" rowmax="" columnmax=""
         rowstep="" columnstep="">
        <!-- rows * columns values -->
-     </matrix>
+     </matrix>``
 
 *vle::value::Xml: a Xml code (encapsulates a C++ std::string):
 
-    <xml>
+    ``<xml>
       <![CDATA[
           [...] ### free data
       ]]>
-    </xml>
+    </xml>``
