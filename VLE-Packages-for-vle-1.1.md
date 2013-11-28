@@ -3,7 +3,8 @@ Packages in VLE are autonomous projects which gather for example source code of 
 ### Example of a package hierarchy
 
     $mypackage
-       |─ buildvle/             ; the compilation directory, it should not be directly modified
+       |─ buildvle/             ; the compilation directory, 
+       |                         ;it should not be directly modified
        |─ cmake/                ; cmake scripts
        |─ data/                 ; data of your package
        |─ doc/                  ; documentation of your package
