@@ -1,10 +1,10 @@
 The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations and some 
 
 Table of content:
-* Example of a VPZ file
-* XML format for ``vle::value``
+* [Example of a VPZ file] (wiki-vpzexample)
+* [XML format for ``vle::value``] (wiki-vpzvalues)
 
-### Example of a VPZ file
+###<a "vpzexample"/> Example of a VPZ file
 
     <source lang="xml">
     <xml>
@@ -73,7 +73,7 @@ Here is the list of dynamics used into the structure defined above. They are C++
     </dynamics>
     <experiment name="" duration="" seed="" combination="linear|total">
 
-This is the definition of the experiment which gives initial conditions. THese initial conditions possibly cntains multiple values in order to simulate experiment plans.
+This is the definition of the experiment which gives initial conditions. These initial conditions possibly cntains multiple values in order to simulate experiment plans.
 
       <conditions>
         <condition name="conditionA">
@@ -90,8 +90,10 @@ This is the definition of the experiment which gives initial conditions. THese i
 There gives the observation system of the model, it allows to produce output files of the simulations. 
 
         <outputs>
-          <output name="outputa" format="distant|local" location="host:port" plugin="text|rdata|csv|cairo..." />
-          <output name="outputb" format="distant" location="127.0.0.1:8000:/tmp" plugin="text|rdata|csv|cairo..." >
+          <output name="outputa" format="distant|local" 
+                  location="host:port" plugin="text|rdata|csv|cairo..." />
+          <output name="outputb" format="distant" 
+                  location="127.0.0.1:8000:/tmp" plugin="text|rdata|csv|cairo..." >
 
 Paramétrage du greffons de sortie.
 
@@ -126,72 +128,61 @@ Three values are possible for the type : "timed|event|finish"
     </xml>
     </source>
 
-### Description of values
+###<a name="vpzvalues" /> Description of values
 
-[[VLE]] uses the ''libvlevalue'' library to provided datas for DEVS external transition and observation, for experimental conditions and some plug-in. The XML syntax is:
+VLE provides a set of classes for representing data in a polymorphic way. All these classes inherit ``vle::value::Value`` and there are used for DEVS external transitions, observations, experimental conditions and some plug-in. The XML syntax is:
 
-*Integer (encapsulate a C++ type ''long integer'') :
-<source lang="xml">
-<integer>10</integer>
-</source>
-*Real (encapsulate a C++ type ''double''):
-<source lang="xml">
-<double>20.003</double>
-</source>
-*Boolean (encapsulate a C++ type ''bool''):
-<source lang="xml">
-<boolean>true</boolean>
-<boolean>1</boolean>
-</source>
-*String (encapsulate a C++ type ''std::string''):
-<source lang="xml">
-<string>
- aaa bbbbb cc ddddd eee ddd fff ggg hhhhhhh iiiiii jj kkkkk lll mmmmmm
- nnn oo ppppppppp qqqqqq rrr sss ttt uuu vvv wwww x yyyy zzz.
-</string>
-</source>
-*2 dimension array of real (encapsulate a C++ type ''boost::multi_array < 2, double >''):
-<source lang="xml">
-<table width="4" height="2">
- 0 1 2 3 4 5 6 7
-</table>
-</source>
-*1 dimension array of real (encapsulate a C++ type ''std::vector < double >''):
-<source lang="xml">
-<tuple>
- 1 2 3 4 5 6 7 8 9 10 11 12
-</tuple>
-</source>
-*Set of value (encapsulte any value, ''std::vector < Value* >''):
-<source lang="xml">
-<set>
- <string>totot</string>
- <integer>123</integer>
-</set>
-</source>
-*Dictionary (encapsulate any value, ''std::map < std::string, Value* >''):
-<source lang="xml">
-<map>
- <key name="tutu">
-  <integer>123</integer>
- </key>
- <key name="tata">
-  <double>123.654987</double>
- </key>
-</map>
-</source>
-*2 dimension array of value (encapsulate any value, ''boost::multi_array < 2, Value* >''):
-<source lang="xml">
-<matrix rows="" columns="" rowmax="" columnmax=""
+* vle::value::Integer (encapsulate a C++ long integer) :
+    
+    
+     <integer>10</integer>
+    
+* vle::value::Double (encapsulate a C++ double):
+
+     <double>20.003</double>
+
+* vle::value::Boolean (encapsulate a C++ bool):
+
+     <boolean>true</boolean>
+     <boolean>1</boolean>
+
+*vle::value::String (encapsulate a C++ std::string):
+
+     <string>this is a string.</string>
+
+* vle::value::Table: a 2 dimension array of real (encapsulate a C++ boost::multi_array < 2, double >):
+     
+     <table width="4" height="2"> 0 1 2 3 4 5 6 7 </table>
+
+*vle::value::Tuple: a 1 dimension array of real (encapsulate a C++ std::vector < double >):
+
+     <tuple> 1 2 3 4 5 6 7 8 9 10 11 12 </tuple>
+
+*vle::value::Value: a 1 dimmension array of values (encapsulates a std::vector < Value* >):
+
+     <set>
+       <string>totot</string>
+       <integer>123</integer>
+     </set>
+
+*vle::value::Map: a dictionary (encapsulates a std::map < std::string, Value* >):
+
+     <map>
+       <key name="tutu"><integer>123</integer></key>
+       <key name="tata"><double>123.654987</double></key>
+     </map>
+
+*vle::value::Matix: a 2 dimension array of values (encapsulate boost::multi_array < 2, Value* >):
+
+     <matrix rows="" columns="" rowmax="" columnmax=""
         rowstep="" columnstep="">
- ... <!-- rows * columns values -->
-</matrix>
-</source>
-*Xml (encapsulate a C++ type ''std::string''):
-<source lang="xml">
-<xml>
-<![CDATA[
- [...] ### free data
-]]>
-</xml>
-</source>
+       <!-- rows * columns values -->
+     </matrix>
+
+*vle::value::Xml: a Xml code (encapsulates a C++ std::string):
+
+    <xml>
+      <![CDATA[
+          [...] ### free data
+      ]]>
+    </xml>
