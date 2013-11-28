@@ -11,6 +11,17 @@ Installation process is given on the download page.
 
 VLE provides three applications : [vle](vle-application-for-vle-1.1), [gvle](gvle-application-for-vle-1.1) and [mvle](mvle-application-for-vle-1.1). ``vle`` is required to simulate the models, ``gvle`` is the gui interface for dsigning models and ``mvle`` is required to use mpi for parallelising simulations. Note that a mpi library should be available for building ``mvle`` (see the building options of the [build page](Get-vle-from-sources-for-vle-1.1))
 
+### VPZ files
+
+The VPZ (VLE Project file Zipped), is an XML file format use in VLE to represent:
+* the structure of the models: hierachy of coupled models, atomic models, connections, inputs and outputs port
+* the experimental conditions: how to initialize atomic models,
+* the observation: how to observe atomic models, output file format, observation policy (constant timed observation, by event or at the end of the simulation).
+* the experimental designs: which values to test for such experimental conditions. 
+
+The detail of the format is given into this page : [XML format of VPZ files](XML-format-of-VPZ-files-for-vle-1.1).
+The VPZ fiels are generally located into the ``exp`` of a [VLE packages page](VLE-Packages-for-vle 1.1).
+
 ### VLE packages and distribution
 
 VLE provides packages for models, extensions, external libraries. See the [VLE packages page](VLE-Packages-for-vle 1.1). For users, modeling consists in developping its own package.
