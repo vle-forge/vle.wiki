@@ -1,14 +1,12 @@
-The VPZ file uses a DTD (Document Type Definition) to define the syntax:
-* http://www.vle-project.org/vle-1.1.0.dtd
-
-=== Description of the VPZ ===
+The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations.
 
     <source lang="xml">
     <xml>
     <?xml version="1.0"?>
-    <!-- Soit vous utilisez la dtd localisée sur le site web -->
-    <!DOCTYPE vle_project PUBLIC "-//VLE TEAM//DTD Strict//EN"
-    "http://www.vle-project.org/vle-0.8.0.dtd">
+
+Below is the declaration of the use of the vle DTD.
+
+    <!DOCTYPE vle_project PUBLIC "-//VLE TEAM//DTD Strict//EN" "http://www.vle-project.org/vle-1.1.0.dtd">
     <vle_project author="..." date="..." version="...">
     <structures>
       <model name="topmodel" type="coupled">
@@ -22,79 +20,53 @@ The VPZ file uses a DTD (Document Type Definition) to define the syntax:
         </out>
         <submodels>
           <model name="a" type="atomic" dynamics="dynamicA" conditions="conditionA" observables="obsA">
-          <!--
-            Nouveaux attributs qui font les liens vers les balises de
-            dynamique et d'expérience pour supprimer la barrière des nom
-            unique dans la hiérarchie de modèles.
-            À noter la suppression des ports init et state dans la 
-            définition de structures des modèles atomiques. Ils sont
-            déplacés dans la définition de l'expérience.
-           -->
-             <in>
-               <port name="..." />
-               <port name="..." />
-             </in>
-             <out>
-               <port name="..." />
-               <port name="..." />
-             </out>
-           </model>
-           <model name="b" type="atomic">
-             <in>
-               <port name="..." />
-               <port name="..." />
-             </in>
-             <out>
-               <port name="..." />
-               <port name="..." />
-             </out>
-           </model>
-         </submodels>
-         <connections>
-           <connection type="input|output|internal">
-             <origin model="..." port="..." />
-             <destination model="..." port="..." />
-           </connection>
-         </connections>
-       </model>
-     </structures>
-     <dynamics>
-     <!--
-     ici, une simple liste de dynamique, à noter le changement de nom 
-     de l'attribut, formalism devient library. Les attributs 'library'
-     et model permettent de specifier le nom du modèle qui se trouve
-     dans la bibliothèque dynamique. Deux possibilités sont
-     offertes pour définir un modèles DEVS : utiliser la méthode
-     DECLARE_DYNAMICS(example::counter) avec la définition
-     XML suivante :
-     -->
-       <dynamic name="dynamicA" library="libcounter" location="host:port"/>
-       <!--
-        Où utiliser de multiples modèles dans une même bibliothèque
-        dynamique :
-       -->
-       <dynamic name="dynamicB" library="big" model="toto" />
-       <dynamic name="dynamicB" library="big" model="titi" />
-       <dynamic name="dynamicB" library="big" model="tutu" />
-       <!--
-        Dans ce cas, il faut utiliser la macro :
-        DECLARE_NAMED_DYNAMICS(toto, example::toto)
-        DECLARE_NAMED_DYNAMICS(tutu, example2::tutu)
-        DECLARE_NAMED_DYNAMICS(titi, example3::titi)
-       -->
-     </dynamics>
-     <experiment name="" duration="" seed="" combination="linear|total">
-     <!--
-      seed permet ici, d'initialiser la graîne du générateur aléatoire
-      mais uniquement pour les simulations. Pour les plans, il faut
-      passer par les réplicas.
-     -->
-     <replicas seed="" number="" />
+
+Submodels are possibly couple models or atomic models and are used to represent DEVS model hierarchy. 
+Thus, the model 'a' is a submodel of 'topmodel' and is an atomic model. In VLE we use the syntax 'topmodel::a' to refer to this dub model.
+
+            <in>
+              <port name="..." />
+              <port name="..." />
+            </in>
+            <out>
+              <port name="..." />
+              <port name="..." />
+            </out>
+          </model>
+          <model name="b" type="atomic">
+            <in>
+              <port name="..." />
+              <port name="..." />
+            </in>
+            <out>
+              <port name="..." />
+              <port name="..." />
+            </out>
+          </model>
+        </submodels>
+        <connections>
+          <connection type="input|output|internal">
+            <origin model="..." port="..." />
+            <destination model="..." port="..." />
+          </connection>
+        </connections>
+      </model>
+    </structures>
+    <dynamics>
+
+Here is the list of dynamics used into the structure defined above. They are C++ plugins and provide the dynamics behavior of atomic models (DEVS functions of atomic model). To write such dynamic, you have to define classes that inherits ``class MyDyn : puble vle::dev::Dynamics`` and add the macro ``DECLARE_DYNAMICS(MyDyn)`` in the end of your cpp file. 
+
+      <dynamic name="dynamicA" library="libcounter" location="host:port"/>
+      <dynamic name="dynamicB" library="big" model="toto" />
+      <dynamic name="dynamicB" library="big" model="titi" />
+      <dynamic name="dynamicB" library="big" model="tutu" />
+    </dynamics>
+    <experiment name="" duration="" seed="" combination="linear|total">
+
+This is the definition of the experiment which gives initial conditions. THese initial conditions possibly cntains multiple values inorder to simulate experiment plans.
+
      <conditions>
        <condition name="conditionA">
-       <!--
-        la condition qui pose les ports d'initalisation et le plan.
-       -->
        <port name="...">
          <double>34.23</double>
          <double>33.23</double>
