@@ -123,11 +123,11 @@ Three values are possible for the type : "timed|event|finish"
 * finish : observation is called on ly once at the end of simulation (parameter timestep is useless)
 
 
-      </views>
-    </experiment>
-    </vle_project>
-    </xml>
-    </source>
+       </views>
+     </experiment>
+     </vle_project>
+     </xml>
+     </source>
 
 ###<a name="vpzvalues" /> XML format for ``vle::value``
 
