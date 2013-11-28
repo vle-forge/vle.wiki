@@ -1,8 +1,16 @@
-The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations.
+The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations and some 
+
+Table of content:
+* Example of a VPZ file
+* XML format for ``vle::value``
+
+### Example of a VPZ file
 
     <source lang="xml">
     <xml>
     <?xml version="1.0"?>
+
+
 
 Below is the declaration of the use of the vle DTD.
 
@@ -65,66 +73,60 @@ Here is the list of dynamics used into the structure defined above. They are C++
     </dynamics>
     <experiment name="" duration="" seed="" combination="linear|total">
 
-This is the definition of the experiment which gives initial conditions. THese initial conditions possibly cntains multiple values inorder to simulate experiment plans.
+This is the definition of the experiment which gives initial conditions. THese initial conditions possibly cntains multiple values in order to simulate experiment plans.
 
-     <conditions>
-       <condition name="conditionA">
-       <port name="...">
-         <double>34.23</double>
-         <double>33.23</double>
-         <double>32.23</double>
-         <double>31.23</double>
-       </port>
-     </condition>
-   </conditions>
-   <views>
-     <outputs>
-       <output name="outputa" format="distant|local" location="host:port" plugin="text|rdata|csv|cairo..." />
-       <!--
-         L'attribut format possède deux valeurs, distant pour une connection 
-         avec un démon OOV ou EOV, l'attribut location doit alors fournir
-         le 3-uples "machine:port:dossier". Si l'attribut format vaut local
-         la balise location peut ne pas exister, si elle existe, elle fournit
-         un chemin où les fichiers de sortie seront écris. L'attribut plugin
-         indique à VLE où aux démons EOV et OOV, le type d'affiche voulu. Les
-         plugin texte courant sont csv, rdata et text.
-       -->
-       <output name="outputb" format="distant" location="127.0.0.1:8000:/tmp" plugin="text|rdata|csv|cairo..." >
-       <!--
-         Paramétrage du greffons de sortie.
-       -->
-       </output>
-     </outputs>
-     <observables>
-       <observable name="obsA">
-       <port name="x">
-         <attachedview name="measureA" />
-       </port>
-       <port name="y" />
-       <port name="z" />
-     </observable>
-     <observable name="obsB">
-       <port name="x" />
-       <port name="y">
-         <attachedview name="measureA" />
-       </port>
-       <port name="z" />
-     </observable>
-   </observables>
-   <view name="viewA" type="timed|event|finish" output="outputa" timestep="0.5" />
-    <!--
-    L'attribut timestep n'est nécessaire que pour le type timestep.
-    - timed : résultat de la simulation par par de temps.
-    - event : après chaque transition interne ou externe.
-    - finish : après l'appel de la fonction finish de tous les modèles.
-    -->
-  </views>
- </expriment>
-</vle_project>
-</xml>
-</source>
+      <conditions>
+        <condition name="conditionA">
+          <port name="...">
+            <double>34.23</double>
+            <double>33.23</double>
+            <double>32.23</double>
+            <double>31.23</double>
+          </port>
+        </condition>
+      </conditions>
+      <views>
 
-=== Description of values ===
+There gives the observation system of the model, it allows to produce output files of the simulations. 
+
+        <outputs>
+          <output name="outputa" format="distant|local" location="host:port" plugin="text|rdata|csv|cairo..." />
+          <output name="outputb" format="distant" location="127.0.0.1:8000:/tmp" plugin="text|rdata|csv|cairo..." >
+
+Paramétrage du greffons de sortie.
+
+          </output>
+        </outputs>
+        <observables>
+          <observable name="obsA">
+            <port name="x">
+              <attachedview name="measureA" />
+            </port>
+            <port name="y" />
+            <port name="z" />
+          </observable>
+        <observable name="obsB">
+          <port name="x" />
+          <port name="y">
+            <attachedview name="measureA" />
+          </port>
+          <port name="z" />
+        </observable>
+      </observables>
+      <view name="viewA" type="timed|event|finish" output="outputa" timestep="0.5" />
+
+Three values are possible for the type : "timed|event|finish"
+* timed : observation is called at each timestep.
+* event : observation is called afetr each DEVS transition (parameter timestep is useless)
+* finish : observation is called on ly once at the end of simulation (parameter timestep is useless)
+
+      </views>
+    </experiment>
+    </vle_project>
+    </xml>
+    </source>
+
+### Description of values
 
 [[VLE]] uses the ''libvlevalue'' library to provided datas for DEVS external transition and observation, for experimental conditions and some plug-in. The XML syntax is:
 
