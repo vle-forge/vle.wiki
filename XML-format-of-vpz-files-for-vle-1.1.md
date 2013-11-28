@@ -1,8 +1,8 @@
 The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations and some 
 
 Table of content:
-* [Example of a VPZ file] (wiki-vpzexample)
-* [XML format for ``vle::value``] (wiki-vpzvalues)
+* [Example of a VPZ file] (#wiki-vpzexample)
+* [XML format for ``vle::value``] (#wiki-vpzvalues)
 
 ###<a "vpzexample"/> Example of a VPZ file
 
