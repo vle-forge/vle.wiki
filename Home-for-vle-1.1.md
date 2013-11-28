@@ -29,11 +29,7 @@ The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, bin
 
 ### Specific documentation for c++ coders
 
-Some tools are provided and used all over the code of VLE and its models. If you intend to handle different languages, have a look at the [gettext page](Gettext-for-vle-1.1).  
-
-### Other documentations
-
-* see the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/)
+Some tools are provided and used all over the code of VLE and its models. If you intend to handle different languages, have a look at the [gettext page](Gettext-for-vle-1.1). You can also have a look to the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/).
 
 ### Release highlights
 
