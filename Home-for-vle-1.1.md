@@ -3,9 +3,9 @@ This is the home page for technical documentation of vle-1.1. For the other vers
 ### Get VLE
 
 You can get vle from :
-* binaries that are distributed on the [vle-project download page](http://www.vle-project.org/wiki/VLE-1.1). 
+* binaries distributed on the [vle-project download page](http://www.vle-project.org/wiki/VLE-1.1). 
 Installation process is given on the download page.
-* or from sources : see [this page](Get-vle-from-sources-for-vle-1.1)
+* or build vle from sources : see [this page](Get-vle-from-sources-for-vle-1.1)
 
 ### Applications 
 
