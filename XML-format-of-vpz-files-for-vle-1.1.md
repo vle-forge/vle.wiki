@@ -1,4 +1,4 @@
-The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). There is an example with some explanations. You should not modifyVPZ files unless you know what you are doing. [GVLE]  (GVLE-Application-for-vle-1.1) is the GUI application for editing these files.
+The VPZ file uses a DTD (Document Type Definition) to define the syntax (http://www.vle-project.org/vle-1.1.0.dtd). In this page we give an example of VPZ file with some explanations. You should not modifyVPZ files unless you know what you are doing. [GVLE]  (GVLE-Application-for-vle-1.1) is the GUI application for editing these files.
 
 Table of content:
 * [Example of a VPZ file] (#wiki-vpzexample)
