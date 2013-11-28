@@ -1,7 +1,7 @@
 Gettext is a program intended for the management of languages in computer applications. Program coming from the GNU project, It is very used in freeware, command line applications, graphical user interfaces and web sites. Gettext is a set of programs and a "C" API.
 
-For more information: see the documentation of [Gettext](http://www.gnu.org/software/gettext/manual/gettext.html).
-or the wikipedia [page](http://en.wikipedia.org/wiki/Gettext)  
+For more information: see the documentation of [Gettext](http://www.gnu.org/software/gettext/manual/gettext.html)
+and the wikipedia [page](http://en.wikipedia.org/wiki/Gettext).
 
 ### How do the programmer use it in the code
 
@@ -32,12 +32,12 @@ Creation of the catalog from all the C++ files and Glade :
      cd git/vle
      find . -name "*pp" > /tmp/FILES
      find . -name "*glade" >> /tmp/FILES
-     xgettext --language=c++ --boost -k_ -j -f /tmp/FILES -o i18n/vle-0-8.pot
+     xgettext --language=c++ --boost -k_ -j -f /tmp/FILES -o i18n/vle-1-1.pot
 
 Creation of a french translation file of translation:
 
      cd git/vle/i18n
-     msginit -l fr -o fr.po -i vle-0-8.pot
+     msginit -l fr -o fr.po -i vle-1-1.pot
 
 Compilation of a catalog (build by the Gettext script of CMake):
 
