@@ -1,65 +1,64 @@
-The '''VPZ''' uses a DTD (''Document Type Definition'') to define the syntax:
+The VPZ file uses a DTD (Document Type Definition) to define the syntax:
 * http://www.vle-project.org/vle-1.1.0.dtd
 
 === Description of the VPZ ===
 
-<source lang="xml">
-<xml>
-<?xml version="1.0"?>
-<!-- Soit vous utilisez la dtd localisée sur le site web -->
-<!DOCTYPE vle_project PUBLIC "-//VLE TEAM//DTD Strict//EN"
-"http://www.vle-project.org/vle-0.8.0.dtd">
-<vle_project author="..." date="..." version="...">
- <structures>
-  <model name="topmodel" type="coupled">
-   <in>
-    <port name="..." />
-    <port name="..." />
-   </in>
-   <out>
-    <port name="..." />
-    <port name="..." />
-   </out>
-   <submodels>
-    <model name="a" type="atomic" dynamics="dynamicA"
-           conditions="conditionA" observables="obsA">
-       <!--
-       Nouveaux attributs qui font les liens vers les balises de
-       dynamique et d'expérience pour supprimer la barrière des nom
-       unique dans la hiérarchie de modèles.
-       À noter la suppression des ports init et state dans la 
-       définition de structures des modèles atomiques. Ils sont
-       déplacés dans la définition de l'expérience.
-       -->
-     <in>
-      <port name="..." />
-      <port name="..." />
-     </in>
-     <out>
-      <port name="..." />
-      <port name="..." />
-     </out>
-    </model>
-    <model name="b" type="atomic">
-     <in>
-      <port name="..." />
-      <port name="..." />
-     </in>
-     <out>
-      <port name="..." />
-      <port name="..." />
-     </out>
-    </model>
-   </submodels>
-   <connections>
-     <connection type="input|output|internal">
-      <origin model="..." port="..." />
-      <destination model="..." port="..." />
-     </connection>
-   </connections>
-  </model>
- </structures>
- <dynamics>
+    <source lang="xml">
+    <xml>
+    <?xml version="1.0"?>
+    <!-- Soit vous utilisez la dtd localisée sur le site web -->
+    <!DOCTYPE vle_project PUBLIC "-//VLE TEAM//DTD Strict//EN"
+    "http://www.vle-project.org/vle-0.8.0.dtd">
+    <vle_project author="..." date="..." version="...">
+    <structures>
+      <model name="topmodel" type="coupled">
+        <in>
+          <port name="..." />
+          <port name="..." />
+        </in>
+        <out>
+          <port name="..." />
+          <port name="..." />
+        </out>
+        <submodels>
+          <model name="a" type="atomic" dynamics="dynamicA" conditions="conditionA" observables="obsA">
+          <!--
+            Nouveaux attributs qui font les liens vers les balises de
+            dynamique et d'expérience pour supprimer la barrière des nom
+            unique dans la hiérarchie de modèles.
+            À noter la suppression des ports init et state dans la 
+            définition de structures des modèles atomiques. Ils sont
+            déplacés dans la définition de l'expérience.
+           -->
+             <in>
+               <port name="..." />
+               <port name="..." />
+             </in>
+            <out>
+              <port name="..." />
+              <port name="..." />
+           </out>
+         </model>
+         <model name="b" type="atomic">
+           <in>
+             <port name="..." />
+             <port name="..." />
+           </in>
+           <out>
+             <port name="..." />
+             <port name="..." />
+           </out>
+         </model>
+       </submodels>
+       <connections>
+         <connection type="input|output|internal">
+           <origin model="..." port="..." />
+           <destination model="..." port="..." />
+         </connection>
+       </connections>
+     </model>
+   </structures>
+   <dynamics>
      <!--
      ici, une simple liste de dynamique, à noter le changement de nom 
      de l'attribut, formalism devient library. Les attributs 'library'
@@ -69,22 +68,22 @@ The '''VPZ''' uses a DTD (''Document Type Definition'') to define the syntax:
      DECLARE_DYNAMICS(example::counter) avec la définition
      XML suivante :
      -->
-  <dynamic name="dynamicA" library="libcounter" location="host:port"/>
-     <!--
-     Où utiliser de multiples modèles dans une même bibliothèque
-     dynamique :
-     -->
-  <dynamic name="dynamicB" library="big" model="toto" />
-  <dynamic name="dynamicB" library="big" model="titi" />
-  <dynamic name="dynamicB" library="big" model="tutu" />
-     <!--
-     Dans ce cas, il faut utiliser la macro :
-     DECLARE_NAMED_DYNAMICS(toto, example::toto)
-     DECLARE_NAMED_DYNAMICS(tutu, example2::tutu)
-     DECLARE_NAMED_DYNAMICS(titi, example3::titi)
-     -->
- </dynamics>
-<experiment name="" duration="" seed="" combination="linear|total">
+      <dynamic name="dynamicA" library="libcounter" location="host:port"/>
+       <!--
+        Où utiliser de multiples modèles dans une même bibliothèque
+        dynamique :
+       -->
+      <dynamic name="dynamicB" library="big" model="toto" />
+      <dynamic name="dynamicB" library="big" model="titi" />
+      <dynamic name="dynamicB" library="big" model="tutu" />
+       <!--
+        Dans ce cas, il faut utiliser la macro :
+        DECLARE_NAMED_DYNAMICS(toto, example::toto)
+        DECLARE_NAMED_DYNAMICS(tutu, example2::tutu)
+        DECLARE_NAMED_DYNAMICS(titi, example3::titi)
+       -->
+   </dynamics>
+ <experiment name="" duration="" seed="" combination="linear|total">
     <!--
     seed permet ici, d'initialiser la graîne du générateur aléatoire
     mais uniquement pour les simulations. Pour les plans, il faut
