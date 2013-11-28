@@ -29,7 +29,7 @@ A package or project in VLE have several directories and sub-directories. Althou
 
 ### The VPZ files into the exp directory (eg. mymodel.vpz)
 
-A VPZ file represents a model and the experiment associated to the model. It can be simulated by [vle application](VLE-Application-for-vle-1.1). It contains the structure of the model (seen as a graph) and inputs/outputs of the models. You can edit the model with the [gvle application](GVLE-Application-for-vle-1.1). 
+A VPZ file represents a model and the experiment associated to the model. It can be simulated by [vle application](VLE-Application-for-vle-1.1). It contains the structure of the model (seen as a graph) and inputs/outputs of the models. You can edit the model with the [gvle application](GVLE-Application-for-vle-1.1). The XML structure of this file is detailed [here] (XML-format-of-vpz-files-for-vle-1.1).
 
 ### The Description.txt file
 
