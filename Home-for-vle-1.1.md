@@ -15,12 +15,11 @@ VLE provides three applications : [vle](vle-application-for-vle-1.1), [gvle](gvl
 
 The VPZ (VLE Project file Zipped) is an XML file format use in VLE to represent:
 * the structure of a model: hierachy of coupled models, atomic models, connections, inputs and outputs port
-* the experimental conditions: how to initialize atomic models,
+* the experimental conditions: how to initialize atomic models, multiple values can be given in order to perform multiple simulations.
 * the observation: how to observe atomic models, output file format, observation policy (constant timed observation, by event or at the end of the simulation).
-* the experimental designs: which values to test for such experimental conditions. 
 
 The detail of the format is given into this page : [XML format of VPZ files](XML-format-of-VPZ-files-for-vle 1.1).
-The VPZ files are generally located into the ``exp`` directory of a [VLE packages page](VLE-Packages-for-vle 1.1).
+The VPZ files are generally located into the ``exp`` directory of a [VLE package](VLE-Packages-for-vle 1.1).
 
 ### VLE packages and distribution
 
