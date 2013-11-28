@@ -128,7 +128,7 @@ Three values are possible for the type : "timed|event|finish"
     </xml>
     </source>
 
-###<a name="vpzvalues" /> Description of values
+###<a name="vpzvalues" /> XML format for ``vle::value``
 
 VLE provides a set of classes for representing data in a polymorphic way. All these classes inherit ``vle::value::Value`` and there are used for DEVS external transitions, observations, experimental conditions and some plug-in. The XML syntax is:
 
