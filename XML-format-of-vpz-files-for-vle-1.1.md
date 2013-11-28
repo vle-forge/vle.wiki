@@ -129,7 +129,7 @@ Three values are possible for the type : "timed|event|finish"
     </experiment>
     </vle_project>
     </xml>
-         </source>
+    </source>
 
 ###<a name="vpzvalues" /> XML format for ``vle::value``
 
