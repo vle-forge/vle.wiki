@@ -1,13 +1,11 @@
 This is the home page for technical documentation of vle-1.1. For the other versions, see the [home page](Home).
 
 ### Get VLE
+
 You can get vle from :
 * binaries that are distributed on the [vle-project download page](http://www.vle-project.org/wiki/VLE-1.1). 
 Installation process is given on the download page.
 * or from sources : see [this page](Get-vle-from-sources-for-vle-1.1)
-
-### External documentation
-* see the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/)
 
 ### Applications 
 
@@ -28,6 +26,14 @@ VLE provides port to other languages R, python. Works around matlab and java por
 ### VLE home
 
 The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should not modify directly this directory unless you know what you are doing.
+
+### Specific documentation for c++ coders
+
+Some tools are provided and used all over the code of VLE and its models. If you intend to handle different languages, have a look at the [gettext page](Gettext-for-vle-1.1).  
+
+### Other documentations
+
+* see the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/)
 
 ### Release highlights
 
