@@ -3,8 +3,18 @@ On this page you can see how to get sources of vle and how to build and install 
 On Debian and Ubuntu, the documentation shows how to install without using the deb package system.
 I you want to produce a deb package, read [this section](#wiki-debpackage). You can also use different [building options](#wiki-buildingoptions).
 
+Table of content:
 
-### Get source code 
+* [Get source code](#wiki-getsourcecode)
+* [Build on Debian Sid ](#wiki-builddebiansid)
+* [Build on Ubuntu 12.04](#wiki-buildubuntu12.04)
+* [Build on Ubuntu 12.10](#wiki-buildubuntu12.10)
+* [Building a Deb package (Ubuntu or Debian)](#wiki-debpackage)
+* [Building options](#wiki-buildingoptions).
+* [Build on Win32 (not recommended)](#wiki-buildwin32)
+* [Build for Win32 : cross compilation with MXE (not recommended, deprecated)](#wiki-buildwin32cross)
+
+###<a name="getsourcecode" /> Get source code 
 You can get sources from either the git repository 
 
     git clone https://github.com/vle-forge/vle.git
@@ -15,7 +25,7 @@ Or the source archive :
 * Download [vle-1.1](http://sourceforge.net/projects/vle/files/1.1/1.1.0-beta4/vle-1.1.0-beta4.zip/download vle-1.1.0-beta4.tar.gz)  on sourceforge
 * decompress the archive (use ``tar xfz`` on linux and for example 7zip on windows)
 
-### Build on Debian Sid  
+###<a name="builddebiansid" /> Build on Debian Sid  
 
     # install the dependencies
     sudo aptitude install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libgtksourceviewmm-2.0-dev \
@@ -32,7 +42,7 @@ Or the source archive :
     sudo make install
 
 
-### Build on Ubuntu 12.04
+###<a name="buildubuntu12.04" /> Build on Ubuntu 12.04
 
     # install the dependencies
     sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libboost1.48-dev  \
@@ -50,7 +60,7 @@ Or the source archive :
     make
     sudo make install
 
-### Build on Ubuntu 12.10
+###<a name="buildubuntu12.10" /> Build on Ubuntu 12.10
 
     # install the dependencies
     sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libboost1.49-dev  \
@@ -88,7 +98,7 @@ The examples of buildings process that are given above can be changed by passing
 * ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
 * ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
 
-### Build on Win32 (not recommended)
+###<a name="buildwin32" /> Build on Win32 (not recommended)
 
 You should consider using the binaries of vle.
 
@@ -180,7 +190,7 @@ You should consider using the binaries of vle.
        cpack.exe -G NSIS
        set PATH=%OLDPATH%
 
-### Build for Win32 : cross compilation with MXE (not recommended, deprecated)
+###<a name="buildwin32cross" /> Build for Win32 : cross compilation with MXE (not recommended, deprecated)
 
 You should consider using the binaries of vle.
 
