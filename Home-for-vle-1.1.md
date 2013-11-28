@@ -27,7 +27,7 @@ VLE provides port to other languages R, python. Works around matlab and java por
 
 The [VLE_HOME](VLE-Home-for-vle 1.1) is a directory that contains log files, binaries of [VLE packages](VLE-Packages-for-vle-1.1) and [configuration file](VLE-configuration-file-for-vle-1.1). You should not modify directly this directory unless you know what you are doing.
 
-### Specific documentation for c++ coders
+### Specific documentation for C++ developpers
 
 Some tools are provided and used all over the code of VLE and its models. If you intend to handle different languages, have a look at the [gettext page](Gettext-for-vle-1.1). You can also have a look to the [doxygen documentation] (http://www.vle-project.org/doxygen/dev/).
 
