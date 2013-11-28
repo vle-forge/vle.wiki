@@ -34,31 +34,31 @@ The VPZ file uses a DTD (Document Type Definition) to define the syntax:
                <port name="..." />
                <port name="..." />
              </in>
-            <out>
-              <port name="..." />
-              <port name="..." />
-           </out>
-         </model>
-         <model name="b" type="atomic">
-           <in>
-             <port name="..." />
-             <port name="..." />
-           </in>
-           <out>
-             <port name="..." />
-             <port name="..." />
-           </out>
-         </model>
-       </submodels>
-       <connections>
-         <connection type="input|output|internal">
-           <origin model="..." port="..." />
-           <destination model="..." port="..." />
-         </connection>
-       </connections>
-     </model>
-   </structures>
-   <dynamics>
+             <out>
+               <port name="..." />
+               <port name="..." />
+             </out>
+           </model>
+           <model name="b" type="atomic">
+             <in>
+               <port name="..." />
+               <port name="..." />
+             </in>
+             <out>
+               <port name="..." />
+               <port name="..." />
+             </out>
+           </model>
+         </submodels>
+         <connections>
+           <connection type="input|output|internal">
+             <origin model="..." port="..." />
+             <destination model="..." port="..." />
+           </connection>
+         </connections>
+       </model>
+     </structures>
+     <dynamics>
      <!--
      ici, une simple liste de dynamique, à noter le changement de nom 
      de l'attribut, formalism devient library. Les attributs 'library'
@@ -68,76 +68,74 @@ The VPZ file uses a DTD (Document Type Definition) to define the syntax:
      DECLARE_DYNAMICS(example::counter) avec la définition
      XML suivante :
      -->
-      <dynamic name="dynamicA" library="libcounter" location="host:port"/>
+       <dynamic name="dynamicA" library="libcounter" location="host:port"/>
        <!--
         Où utiliser de multiples modèles dans une même bibliothèque
         dynamique :
        -->
-      <dynamic name="dynamicB" library="big" model="toto" />
-      <dynamic name="dynamicB" library="big" model="titi" />
-      <dynamic name="dynamicB" library="big" model="tutu" />
+       <dynamic name="dynamicB" library="big" model="toto" />
+       <dynamic name="dynamicB" library="big" model="titi" />
+       <dynamic name="dynamicB" library="big" model="tutu" />
        <!--
         Dans ce cas, il faut utiliser la macro :
         DECLARE_NAMED_DYNAMICS(toto, example::toto)
         DECLARE_NAMED_DYNAMICS(tutu, example2::tutu)
         DECLARE_NAMED_DYNAMICS(titi, example3::titi)
        -->
-   </dynamics>
- <experiment name="" duration="" seed="" combination="linear|total">
-    <!--
-    seed permet ici, d'initialiser la graîne du générateur aléatoire
-    mais uniquement pour les simulations. Pour les plans, il faut
-    passer par les réplicas.
-    -->
-  <replicas seed="" number="" />
-  <conditions>
-   <condition name="conditionA">
-    <!--
-    la condition qui pose les ports d'initalisation et le plan.
-    -->
-    <port name="...">
-     <double>34.23</double>
-     <double>33.23</double>
-     <double>32.23</double>
-     <double>31.23</double>
-    </port>
-   </condition>
-  </conditions>
-  <views>
-   <outputs>
-    <output name="outputa" format="distant|local" location="host:port"
-            plugin="text|rdata|csv|cairo..." />
+     </dynamics>
+     <experiment name="" duration="" seed="" combination="linear|total">
+     <!--
+      seed permet ici, d'initialiser la graîne du générateur aléatoire
+      mais uniquement pour les simulations. Pour les plans, il faut
+      passer par les réplicas.
+     -->
+     <replicas seed="" number="" />
+     <conditions>
+       <condition name="conditionA">
        <!--
-       L'attribut format possède deux valeurs, distant pour une connection 
-       avec un démon OOV ou EOV, l'attribut location doit alors fournir
-       le 3-uples "machine:port:dossier". Si l'attribut format vaut local
-       la balise location peut ne pas exister, si elle existe, elle fournit
-       un chemin où les fichiers de sortie seront écris. L'attribut plugin
-       indique à VLE où aux démons EOV et OOV, le type d'affiche voulu. Les
-       plugin texte courant sont csv, rdata et text.
+        la condition qui pose les ports d'initalisation et le plan.
        -->
-    <output name="outputb" format="distant" location="127.0.0.1:8000:/tmp"
-            plugin="text|rdata|csv|cairo..." >
+       <port name="...">
+         <double>34.23</double>
+         <double>33.23</double>
+         <double>32.23</double>
+         <double>31.23</double>
+       </port>
+     </condition>
+   </conditions>
+   <views>
+     <outputs>
+       <output name="outputa" format="distant|local" location="host:port" plugin="text|rdata|csv|cairo..." />
        <!--
-       Paramétrage du greffons de sortie.
+         L'attribut format possède deux valeurs, distant pour une connection 
+         avec un démon OOV ou EOV, l'attribut location doit alors fournir
+         le 3-uples "machine:port:dossier". Si l'attribut format vaut local
+         la balise location peut ne pas exister, si elle existe, elle fournit
+         un chemin où les fichiers de sortie seront écris. L'attribut plugin
+         indique à VLE où aux démons EOV et OOV, le type d'affiche voulu. Les
+         plugin texte courant sont csv, rdata et text.
        -->
-    </output>
-   </outputs>
-   <observables>
-    <observable name="obsA">
-     <port name="x">
-      <attachedview name="measureA" />
-     </port>
-     <port name="y" />
-     <port name="z" />
-    </observable>
-    <observable name="obsB">
-     <port name="x" />
-     <port name="y">
-      <attachedview name="measureA" />
-     </port>
-     <port name="z" />
-    </observable>
+       <output name="outputb" format="distant" location="127.0.0.1:8000:/tmp" plugin="text|rdata|csv|cairo..." >
+       <!--
+         Paramétrage du greffons de sortie.
+       -->
+       </output>
+     </outputs>
+     <observables>
+       <observable name="obsA">
+       <port name="x">
+         <attachedview name="measureA" />
+       </port>
+       <port name="y" />
+       <port name="z" />
+     </observable>
+     <observable name="obsB">
+       <port name="x" />
+       <port name="y">
+         <attachedview name="measureA" />
+       </port>
+       <port name="z" />
+     </observable>
    </observables>
    <view name="viewA" type="timed|event|finish" output="outputa" timestep="0.5" />
     <!--
