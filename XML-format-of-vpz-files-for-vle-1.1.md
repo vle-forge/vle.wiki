@@ -107,20 +107,21 @@ Paramétrage du greffons de sortie.
             <port name="y" />
             <port name="z" />
           </observable>
-        <observable name="obsB">
-          <port name="x" />
-          <port name="y">
-            <attachedview name="measureA" />
-          </port>
-          <port name="z" />
-        </observable>
-      </observables>
-      <view name="viewA" type="timed|event|finish" output="outputa" timestep="0.5" />
+          <observable name="obsB">
+            <port name="x" />
+            <port name="y">
+              <attachedview name="measureA" />
+            </port>
+            <port name="z" />
+          </observable>
+        </observables>
+        <view name="viewA" type="timed|event|finish" output="outputa" timestep="0.5" />
 
 Three values are possible for the type : "timed|event|finish"
 * timed : observation is called at each timestep.
 * event : observation is called afetr each DEVS transition (parameter timestep is useless)
 * finish : observation is called on ly once at the end of simulation (parameter timestep is useless)
+
 
       </views>
     </experiment>
