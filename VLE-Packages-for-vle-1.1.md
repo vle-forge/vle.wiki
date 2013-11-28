@@ -11,7 +11,7 @@ Packages in VLE are autonomous projects which gather for example source code of 
        |─ exp/                  ; experience, ie. vpz, of your package
        │   └─ CMakeLists.txt    ; CMake file of the directory exp
        │   └─ mymodel.vpz       ; your experiment (vpz file)
-       |─ src/                   ; directory of the source code
+       |─ src/                  ; directory of the source code
        │   └─ CMakeLists.txt    ; CMake file of the directory src
        │   └─ mydynamics.cpp    ; cpp code for your dynamics (DEVS atomic model)
        |─ test/                 ; directory containing the unit tests for your package
