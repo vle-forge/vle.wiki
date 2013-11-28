@@ -1,4 +1,4 @@
-Packages in VLE are autonomous projects which gather for example source code of DEVS models, VPZ files, documentations or datas. The goal of the packages in VLE are to improve the development of big models and to facilitate the sharing of models and code.
+Packages in VLE are autonomous projects which gather for example source code of DEVS models, VPZ files, documentations or datas. The goal of the packages in VLE is to improve the development of big models and to facilitate the sharing of models and code.
 
 ### Example of a package hierarchy
 
