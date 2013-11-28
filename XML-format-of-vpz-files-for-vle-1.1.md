@@ -133,8 +133,7 @@ Three values are possible for the type : "timed|event|finish"
 VLE provides a set of classes for representing data in a polymorphic way. All these classes inherit ``vle::value::Value`` and there are used for DEVS external transitions, observations, experimental conditions and some plug-in. The XML syntax is:
 
 * vle::value::Integer (encapsulate a C++ long integer) :
-    
-    
+
        ``<integer>10</integer>``
     
 * vle::value::Double (encapsulate a C++ double):
@@ -159,16 +158,19 @@ VLE provides a set of classes for representing data in a polymorphic way. All th
      ``<tuple> 1 2 3 4 5 6 7 8 9 10 11 12 </tuple>``
 
 * vle::value::Value: a 1 dimmension array of values (encapsulates a std::vector < Value* >):
-     ``<set>
-       <string>totot</string>
-       <integer>123</integer>
-     </set>``
+
+
+      ``<set>
+        <string>totot</string>
+        <integer>123</integer>
+      </set>``
 
 * vle::value::Map: a dictionary (encapsulates a std::map < std::string, Value* >):
-     ``<map>
-       <key name="tutu"><integer>123</integer></key>
-       <key name="tata"><double>123.654987</double></key>
-     </map>``
+
+``<map>
+  <key name="tutu"><integer>123</integer></key>
+  <key name="tata"><double>123.654987</double></key>
+</map>``
 
 * vle::value::Matix: a 2 dimension array of values (encapsulate boost::multi_array < 2, Value* >):
      ``<matrix rows="" columns="" rowmax="" columnmax=""
