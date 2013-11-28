@@ -62,14 +62,17 @@ Thus, the model 'a' is a submodel of 'topmodel' and is an atomic model. In VLE w
         </connections>
       </model>
     </structures>
+
+Below is the list of dynamics used into the structure defined above. They are C++ plugins and provide the dynamics behavior of atomic models (DEVS functions of atomic model). To write such dynamic, you have to define a C++ classe (ie MyDyn) ``vle::dev::Dynamics`` and add the macro ``DECLARE_DYNAMICS(MyDyn)`` in the end of your cpp file. 
+
     <dynamics>
+      <dynamic name="dynamicA" library="libcounter" package="pkg1"/>
 
-Here is the list of dynamics used into the structure defined above. They are C++ plugins and provide the dynamics behavior of atomic models (DEVS functions of atomic model). To write such dynamic, you have to define a C++ classe (ie MyDyn) ``vle::dev::Dynamics`` and add the macro ``DECLARE_DYNAMICS(MyDyn)`` in the end of your cpp file. 
+The dynamic declared above refers to the library into ``VLE_HOME/pkgs-1.1/pkg1/plugins/simulator/libcounter.dll`` 
 
-      <dynamic name="dynamicA" library="libcounter" location="host:port"/>
-      <dynamic name="dynamicB" library="big" model="toto" />
-      <dynamic name="dynamicB" library="big" model="titi" />
-      <dynamic name="dynamicB" library="big" model="tutu" />
+      <dynamic name="dynamicB" library="big" package="pkg2" />
+      <dynamic name="dynamicB" library="big" package="pkg3" />
+      <dynamic name="dynamicB" library="big" package="pkg3" />
     </dynamics>
     <experiment name="" duration="" seed="" combination="linear|total">
 
