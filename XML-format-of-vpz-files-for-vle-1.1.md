@@ -125,10 +125,10 @@ Three values are possible for the type : "timed|event|finish"
 </ol>
 
 
-           </views>
-         </experiment>
-         </vle_project>
-         </xml>
+      </views>
+    </experiment>
+    </vle_project>
+    </xml>
          </source>
 
 ###<a name="vpzvalues" /> XML format for ``vle::value``
