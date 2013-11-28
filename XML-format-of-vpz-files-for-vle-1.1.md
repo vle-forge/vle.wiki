@@ -74,7 +74,7 @@ The dynamic declared above refers to the library into ``VLE_HOME/pkgs-1.1/pkg1/p
       <dynamic name="dynamicB" library="big" package="pkg3" />
       <dynamic name="dynamicB" library="big" package="pkg3" />
     </dynamics>
-    <experiment name="" duration="" seed="" combination="linear|total">
+    <experiment name="" duration="" begin="" combination="linear">
 
 This is the definition of the experiment which gives initial conditions. These initial conditions possibly cntains multiple values in order to simulate experiment plans.
 
@@ -93,13 +93,17 @@ This is the definition of the experiment which gives initial conditions. These i
 There gives the observation system of the model, it allows to produce output files of the simulations. 
 
         <outputs>
-          <output name="outputa" format="distant|local" 
-                  location="host:port" plugin="text|rdata|csv|cairo..." />
-          <output name="outputb" format="distant" 
-                  location="127.0.0.1:8000:/tmp" plugin="text|rdata|csv|cairo..." >
+          <output name="outputa" format="local" package="vle.output" 
+                  location="" plugin="storage" />
 
-Paramétrage du greffons de sortie.
+The output plugin declared above refers to the c++ library ``VLE_HOME/pkgs-1.1/vle.output/plugins/output/libfile.so``.
 
+          <output name="outputb" format="local" package="vle.output" 
+                  location="" plugin="file" >
+
+Some of the output plugins suche as the 'file' plugin of 'vle.output' can be parameterized, the parameters are given below as ``vle::value::Map``.
+
+            <map><key name="julian-day"><boolean>true</boolean></map>
           </output>
         </outputs>
         <observables>
