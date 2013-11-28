@@ -159,29 +159,29 @@ VLE provides a set of classes for representing data in a polymorphic way. All th
 
 * vle::value::Value: a 1 dimmension array of values (encapsulates a std::vector < Value* >):
 
-
-      ``<set>
+      <set>
         <string>totot</string>
         <integer>123</integer>
-      </set>``
+      </set>
 
 * vle::value::Map: a dictionary (encapsulates a std::map < std::string, Value* >):
 
-``<map>
-  <key name="tutu"><integer>123</integer></key>
-  <key name="tata"><double>123.654987</double></key>
-</map>``
+      <map>
+        <key name="tutu"><integer>123</integer></key>
+        <key name="tata"><double>123.654987</double></key>
+      </map>
 
 * vle::value::Matix: a 2 dimension array of values (encapsulate boost::multi_array < 2, Value* >):
-     ``<matrix rows="" columns="" rowmax="" columnmax=""
+
+     <matrix rows="" columns="" rowmax="" columnmax=""
         rowstep="" columnstep="">
        <!-- rows * columns values -->
      </matrix>``
 
 *vle::value::Xml: a Xml code (encapsulates a C++ std::string):
 
-    ``<xml>
+    <xml>
       <![CDATA[
           [...] ### free data
       ]]>
-    </xml>``
+    </xml>
