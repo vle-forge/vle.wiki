@@ -104,7 +104,7 @@ You should consider using the binaries of vle.
 
 1) Declare a build environment
 
-        set VLE_BUILD_ENV=c:\buildenv
+        set VLE_BUILD_ENV=c:\natifvle
 
 2) Downloads and pre install
 
