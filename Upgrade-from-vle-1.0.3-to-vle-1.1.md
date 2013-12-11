@@ -50,7 +50,7 @@ This is also true for extensions, which are now part of packages : For example, 
  
 e) replace the call to ``output.addEvent(evt)`` by ``output.push_back(evt)`` (mainly in Decision extension) 
 
-3) Update the vpz files into  ``mypkg/src/``
+3) Update the vpz files into  ``mypkg/exp/``
 
 a) using a text editor, remove the xml tag for replicas, rmove a line which looks like : 
 
