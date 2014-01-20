@@ -30,6 +30,7 @@ See the page [write patchs](wiki/patchs)
 * Login as the makerpm user, download the spec file, and store it in /home/makerpm/
 * Compute the RPM by running rpmbuild -ba SPECS/vle.spec
 * If rpmbuild complains of missing dependancies, install them with yum install missing_stuff
+* There is a dirty patch in the spec file to make x86_64 compatible RPM. the problem is that cmake (or make???) always install libs to $DESTDIR/usr/lib. x86_64 libs must go to $DESTDIR/usr/lib64. There must be a way to provide to make or cmake a proper path to the destination lib folder
 
 
 *Summary : 
