@@ -33,19 +33,19 @@ See the page [write patchs](wiki/patchs)
 
 
 *Summary : 
-`# run as root`
-`yum -y install @development-tools fedora-packager`
-`useradd makerpm`
-`usermod -a -G mock makerpm`
-`passwd makerpm`
+*`# run as root`
+*`yum -y install @development-tools fedora-packager`
+*`useradd makerpm`
+*`usermod -a -G mock makerpm`
+*`passwd makerpm`
 
 
-`#run as makerpm`
-`cd ~`
-`rpmdev-setuptree`
-`cd rpmbuild/SPECS`
-`wget THESPECFILE`
-`cd ..`
-`makerpm -ba SPECS/vle.spec`
+*`#run as makerpm`
+*`cd ~`
+*`rpmdev-setuptree`
+*`cd rpmbuild/SPECS`
+*`wget THESPECFILE`
+*`cd ..`
+*`makerpm -ba SPECS/vle.spec`
 
 
