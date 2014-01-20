@@ -20,4 +20,16 @@ See the [Roadmap](wiki/roadmap)
 
 See the page [write patchs](wiki/patchs)
 
+# Build a RPM
+## Known bugs.
+* Do not use cpack. Cpack do not computes proper dependencies and wrongly register system directories as owned by the RPM. Instead, use the standard way, by writing a spec file. The documentation for writing such files is [here](https://fedoraproject.org/wiki/How_to_create_an_RPM_package)
+* Due to a bug in cmake scripts, MPI is not detected properly. The actual RPM disable MPI support as a workaround.
 
+## Build a RPM for your platform
+* First set your system by following the section : [Preparing your system](https://fedoraproject.org/wiki/How_to_create_an_RPM_package#Preparing_your_system).
+* Login as the makerpm user, download the spec file, and store it in /home/makerpm/
+
+`
+
+
+`
