@@ -107,7 +107,8 @@ Build a RPM for your platform
 * Compute the RPM by running ``rpmbuild -ba SPECS/vle.spec``
 * If rpmbuild complains of missing dependancies, install them with yum install missing_stuff
 
-Commands :  
+Commands : 
+ 
      # run as root
      yum -y install @development-tools fedora-packager
      useradd makerpm
