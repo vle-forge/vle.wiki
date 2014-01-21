@@ -99,6 +99,7 @@ Known bugs:
 * Do not use cpack. Cpack do not computes proper dependencies. Cpack wrongly register system folder as RPM owned files. Cpack always put libs in /usr/lib, event for x86_64 libs. Instead, use the standard way, by writing a spec file. The documentation for writing such files is [here](https://fedoraproject.org/wiki/How_to_create_an_RPM_package)
 * Due to a bug in cmake scripts, MPI is not detected properly. The actual RPM disable MPI support as a workaround.
 * Cmake (or maybe make install, I'm not sure), always install libs in  $DESTDIR/usr/lib, but Fedora requires libs to be in an architecture dependant folder (e.g., on x86_64, libs go in  $DESTDIR/usr/lib64). This bug is fixed by renaming the lib folder in the %install section of the spec file. This is a workaround ; for a cleaner install, the original make/cmake has to be patched to handle an option that specifies where the libs are installed.
+* The current RPM do not pass the tests. Now the %check section is disabled as a workaround, but further work is required to investigate what's wrong.
 
 Build a RPM for your platform
 
