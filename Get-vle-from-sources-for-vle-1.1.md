@@ -105,7 +105,7 @@ Known bugs:
 * Cmake (or maybe make install, I'm not sure), always install libs in  $DESTDIR/usr/lib, but Fedora requires libs to be in an architecture dependant folder (e.g., on x86_64, libs go in  $DESTDIR/usr/lib64). This bug is fixed by renaming the lib folder in the %install section of the spec file. This is a workaround ; for a cleaner install, the original make/cmake has to be patched to handle an option that specifies where the libs are installed.
 * The current RPM do not pass the tests. Now the %check section is disabled as a workaround, but further work is required to investigate what's wrong. 
 
-    #ctest output
+    # ctest output
     4 - utilstest_package (Failed)
     10 - vpztest_io (Failed)
     14 - vpztest_graph (Failed)
