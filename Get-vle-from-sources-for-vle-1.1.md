@@ -98,14 +98,14 @@ Known bugs:
 
 * Do not use cpack. Cpack do not computes proper dependencies. Cpack wrongly register system folder as RPM owned files. Instead, use the standard way, by writing a spec file. The documentation for writing such files is [here](https://fedoraproject.org/wiki/How_to_create_an_RPM_package)
 * Due to a bug in cmake scripts, MPI is not detected properly. The actual RPM disable MPI support as a workaround.
-* Cmake (or maybe make, I'm not sure), always install libs in  $DESTDIR/usr/lib, but Fedora requires libs to be in an architecture dependant folder (e.g., on x86_64, libs go in  $DESTDIR/usr/lib64). This bug is fixed by renaming the lib folder in the %install section of the spec file. This is a working workaround, but for a cleaner install, the original make/cmake has to be patched to handle an option that specifies where the libs are installed
+* Cmake (or maybe make install, I'm not sure), always install libs in  $DESTDIR/usr/lib, but Fedora requires libs to be in an architecture dependant folder (e.g., on x86_64, libs go in  $DESTDIR/usr/lib64). This bug is fixed by renaming the lib folder in the %install section of the spec file. This is a workaround ; for a cleaner install, the original make/cmake has to be patched to handle an option that specifies where the libs are installed.
 
 Build a RPM for your platform
 
 * First set your system by following the section : [Preparing your system](https://fedoraproject.org/wiki/How_to_create_an_RPM_package#Preparing_your_system).
 * Login as the makerpm user, download [vle.spec](https://tentacule.be/share/record/vle.spec), and store it in /home/makerpm/rpmbuild/SPECS/
 * Compute the RPM by running ``rpmbuild -ba SPECS/vle.spec``
-* If rpmbuild complains of missing dependancies, install them with yum install missing_stuff
+* If rpmbuild complains of missing dependancies, install them with `yum install missing_stuff`
 
 Commands : 
  
