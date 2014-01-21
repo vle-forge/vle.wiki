@@ -10,6 +10,7 @@ Table of content:
 * [Build on Ubuntu 12.04](#wiki-buildubuntu12.04)
 * [Build on Ubuntu 12.10](#wiki-buildubuntu12.10)
 * [Building a Deb package (Ubuntu or Debian)](#wiki-debpackage)
+* [Building a RPM package (RedHat)](#wiki-rpmpackage)
 * [Building options](#wiki-buildingoptions).
 * [Build on Win32 (not recommended)](#wiki-buildwin32)
 * [Build for Win32 : cross compilation with MXE (not recommended, deprecated)](#wiki-buildwin32cross)
@@ -90,6 +91,37 @@ with :
      make
      cpack -G DEB
      sudo  dpkg -i vle-1.1-Linux-i686.deb
+
+### <a name="rpmpackage" /> Building a RPM package (RedHat).
+
+Known bugs:
+
+* Do not use cpack. Cpack do not computes proper dependencies and wrongly register system directories as owned by the RPM. Instead, use the standard way, by writing a spec file. The documentation for writing such files is [here](https://fedoraproject.org/wiki/How_to_create_an_RPM_package)
+* Due to a bug in cmake scripts, MPI is not detected properly. The actual RPM disable MPI support as a workaround.
+
+Build a RPM for your platform
+
+* First set your system by following the section : [Preparing your system](https://fedoraproject.org/wiki/How_to_create_an_RPM_package#Preparing_your_system).
+* Login as the makerpm user, download the spec file, and store it in /home/makerpm/
+* Compute the RPM by running ``rpmbuild -ba SPECS/vle.spec``
+* If rpmbuild complains of missing dependancies, install them with yum install missing_stuff
+* There is a dirty patch in the spec file to make x86_64 compatible RPM. the problem is that cmake (or make???) always install libs to $DESTDIR/usr/lib. x86_64 libs must go to $DESTDIR/usr/lib64. There must be a way to provide to make or cmake a proper path to the destination lib folder
+
+Summary : 
+
+     `# run as root`
+     `yum -y install @development-tools fedora-packager`
+     `useradd makerpm`
+     `usermod -a -G mock makerpm`
+     `passwd makerpm`
+     `#run as makerpm`
+     `cd ~`
+     `rpmdev-setuptree`
+     `cd rpmbuild/SPECS`
+     `wget THESPECFILE`
+     `cd ..`
+     `makerpm -ba SPECS/vle.spec`
+
 
 ### <a name="buildingoptions" /> Building options.
 
