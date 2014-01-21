@@ -93,6 +93,10 @@ with :
      sudo  dpkg -i vle-1.1-Linux-i686.deb
 
 ### <a name="rpmpackage" /> Building a RPM package (RedHat).
+Download rpms:
+* [vle-1.1-1.fc20.i686.rpm](https://tentacule.be/share/record/vle-1.1-1.fc20.i686.rpm)
+* [vle-1.1-1.fc20.x86_64.rpm](https://tentacule.be/share/record/vle-1.1-1.fc20.x86_64.rpm)
+* [vle.spec](https://tentacule.be/share/record/vle.spec)
 
 Known bugs:
 
