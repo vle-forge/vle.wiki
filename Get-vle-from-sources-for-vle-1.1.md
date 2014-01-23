@@ -157,7 +157,9 @@ You should consider using the binaries of vle.
         git clone vle sources into %VLE_BUILD_ENV% **** dev
         Install Mingw                              **** mingw-get-inst-20120426.exe
         Install gtkmm                              **** gtkmm-win32-devel-2.22 .0-1.exe
+        Install gtksourcevieww                     **** gtksourceview-2.10.0.zip
         Install cmake                              **** cmake-2.8.12-2
+        Install doxygen                            **** latest doxygen version 1.8.6
 
 2.1) Download and install mingw : mingw-get-inst-20120426
 
@@ -178,7 +180,6 @@ You should consider using the binaries of vle.
         ** 1) choose install path c:\CMake
         ** 2) Do NOT Add C:\CMake\bin to the path
 
-
 2.3) Install gtkmm binaries
        
        ** You can fing it here
@@ -186,6 +187,17 @@ You should consider using the binaries of vle.
        ** During install, install into the default directory C:\gtkmm
 
 2.4) Download boost_1_54_0.zip and unzip into %VLE_BUILD_ENV%\boost_1_54_0
+
+2.5) Download doxygen-1.8.6 and install into the default installation directory
+
+2.6) Download Gtksourceview-2.0
+
+       ** You can fing it here
+       ** http://ftp.acc.umu.se/pub/GNOME/binaries/win32/gtksourceview/2.10/gtksourceview-2.10.0.zip
+       ** http://ftp.acc.umu.se/pub/GNOME/binaries/win32/gtksourceview/2.10/gtksourceview-dev-2.10.0.zip
+       ** Unzip files into the default directory C:\gtkmm
+
+2.7) Clone VLE
 
        git clone vle into %VLE_BUILD_ENV%\vle
 
