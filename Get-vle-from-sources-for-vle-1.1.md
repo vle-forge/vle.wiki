@@ -133,7 +133,7 @@ Commands :
      cd rpmbuild/SPECS
      wget --no-check-certificate https://tentacule.be/share/record/vle.spec
      cd ..
-     makerpm -ba SPECS/vle.spec
+     rpmbuild -ba SPECS/vle.spec
 
 
 ### <a name="buildingoptions" /> Building options.
