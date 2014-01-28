@@ -52,7 +52,7 @@ e) replace the call to ``output.addEvent(evt)`` by ``output.push_back(evt)`` (ma
 
 3) Update the vpz files into  ``mypkg/exp/``
 
-a) using a text editor, remove the xml tag for replicas, rmove a line which looks like : 
+a) using a text editor, remove the xml tag for replicas, remove a line which looks like : 
 
       <replicas seed="581869302" number="1" /> 
 
