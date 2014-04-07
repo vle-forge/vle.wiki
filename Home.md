@@ -8,7 +8,7 @@ It provides documentation for the following vle versions :
 ### How to upgrade
 Details are given to users in order to upgrade form one version to another:
 * [Upgrade from vle-1.0.3 to vle-1.1](wiki/Upgrade-from-vle-1.0.3-to-vle-1.1)
-* [Upgrade from vle-1.0.3 to vle-1.1](wiki/Upgrade-from-vle-1.1-to-vle-1.2)
+* [Upgrade from vle-1.1 to vle-1.2](wiki/Upgrade-from-vle-1.1-to-vle-1.2)
 
 ### Change log
 
