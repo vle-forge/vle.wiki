@@ -12,7 +12,7 @@ with
 
       <experiment name="ExtUpLV"  combination="linear"  >
 
-b) add the specific condition called "simulation_engine" with begin and duration tags ; e.g 
+b) add the specific condition called "simulation_engine" with begin and duration ports ; e.g 
 
       <conditions>
         <condition name="simulation_engine" >
