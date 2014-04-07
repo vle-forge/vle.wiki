@@ -1,4 +1,6 @@
-First of all you should save your package before trying to update it. The modifications to perform on your package proposed here rely on the fact that you did not modified the mentionned files. 
+To update the packages you developped with vle-1.1 :
+* you should first save your package before trying to update it. 
+* the modifications to perform on your package proposed here rely on the fact that you did not modified the mentionned files. 
 
 1) Update the vpz files into  ``mypkg/exp/``
 
