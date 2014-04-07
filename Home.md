@@ -1,7 +1,8 @@
 This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
 It provides documentation for the following vle versions :
-* [vle-1.1](wiki/Home-for-vle-1.1)
-* [vle-1.0](wiki/Home-for-vle-1.0)
+
+* [vle-1.0](wiki/Home-for-vle-1.0) (Old version)
+* [vle-1.1](wiki/Home-for-vle-1.1) 
 * [vle-1.2](wiki/Home-for-vle-1.2) (Not released yet)
 
 ### How to upgrade
