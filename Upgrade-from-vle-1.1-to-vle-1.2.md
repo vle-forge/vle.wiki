@@ -1,6 +1,9 @@
-To update the packages you developped with vle-1.1 :
+To update the packages developped with vle-1.1 :
 * you should first save your package before trying to update it. 
 * the modifications to perform on your package proposed here rely on the fact that you did not modified the mentionned files. 
+
+You can use the python script  ``VLE_INSTALL_DIR/share/convert-vpz11-vpz12.py`` or you can perfoms manually the modifications listed above.
+
 
 1) Update the vpz files into  ``mypkg/exp/``
 
