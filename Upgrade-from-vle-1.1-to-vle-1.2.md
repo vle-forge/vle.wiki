@@ -1,11 +1,10 @@
-
 First of all you should save your package before trying to update it. The modifications to perform on your package proposed here rely on the fact that you did not modified the mentionned files. 
 
 3) Update the vpz files into  ``mypkg/exp/``
 
 a) using a text editor, remove the xml tag for duration and begin, e.g : replace  : 
 
-      <experiment name="ExtUpLV" duration="0.500000000000000" begin="0.000000000000000" combination="linear"  >
+      <experiment name="ExtUpLV" duration="0.5" begin="0.0" combination="linear"  >
 
 with
 
