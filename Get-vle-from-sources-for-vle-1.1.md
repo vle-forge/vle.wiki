@@ -6,12 +6,12 @@ I you want to produce a deb package, read [this section](#wiki-debpackage). You 
 Table of content:
 
 * [Get source code](#wiki-getsourcecode)
+* [Building options](#wiki-buildingoptions)
 * [Build on Debian Sid ](#wiki-builddebiansid)
 * [Build on Ubuntu 12.04](#wiki-buildubuntu12.04)
 * [Build on Ubuntu 12.10](#wiki-buildubuntu12.10)
 * [Building a Deb package (Ubuntu or Debian)](#wiki-debpackage)
 * [Building a RPM package (RedHat)](#wiki-rpmpackage)
-* [Building options](#wiki-buildingoptions).
 * [Build on Win32 (not recommended)](#wiki-buildwin32)
 * [Build for Win32 : cross compilation with MXE (not recommended, deprecated)](#wiki-buildwin32cross)
 
@@ -25,6 +25,13 @@ You can get sources from either the git repository
 Or the source archive : 
 * Download [vle-1.1](http://sourceforge.net/projects/vle/files/1.1/1.1.0/vle-1.1.0.tar.gz)  on sourceforge
 * decompress the archive (use ``tar xfz`` on linux and for example 7zip on windows)
+
+### <a name="buildingoptions" /> Building options.
+
+The examples of buildings process that are given above can be changed by passing other arguments to cmake :
+* ``-DWITH_MPI`` : if OFF , the mpi application ``mvle`` will not be built, if ON it will require that mpi is intalled on your computer. 
+* ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
+* ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
 
 ###<a name="builddebiansid" /> Build on Debian Sid  
 
@@ -135,13 +142,6 @@ Commands :
      cd ..
      rpmbuild -ba SPECS/vle.spec
 
-
-### <a name="buildingoptions" /> Building options.
-
-The examples of buildings process that are given above can be changed by passing other arguments to cmake :
-* ``-DWITH_MPI`` : if OFF , the mpi application ``mvle`` will not be built, if ON it will require that mpi is intalled on your computer. 
-* ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
-* ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
 
 ###<a name="buildwin32" /> Build on Win32 (not recommended)
 
