@@ -22,9 +22,9 @@ It is assumed that you used the standard procedure described [here] (Get-vle-fro
     export PKG_CONFIG_PATH=/c/gtkmm/lib/pkgconfig:/C/MinGW/lib/pkgconfig:/c/natifvle/install/vle/lib/pkgconfig
     export BOOST_ROOT=/C/natifvle/install/boost
 
-R
-> install.packages("RUnit")
-> q()
+    R
+    > install.packages("RUnit")
+    > q()
 
     cd /c/natifvle/rvle
     ./autogen.sh
