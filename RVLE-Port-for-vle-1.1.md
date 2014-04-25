@@ -27,5 +27,5 @@ R
     cd /c/natifvle/rvle
     ./autogen.sh
     ./configure
-cd ..
-R CMD INSTALL --build rvle
+    cd ..
+    R CMD INSTALL --build rvle
