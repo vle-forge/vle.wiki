@@ -24,8 +24,8 @@ R
 > install.packages("RUnit")
 > q()
 
-cd /c/natifvle/rvle
-./autogen.sh
-./configure
+    cd /c/natifvle/rvle
+    ./autogen.sh
+    ./configure
 cd ..
 R CMD INSTALL --build rvle
