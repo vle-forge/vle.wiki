@@ -28,7 +28,7 @@ Or the source archive :
 
 ### <a name="buildingoptions" /> Building options.
 
-The examples of buildings process that are given above can be changed by passing other arguments to cmake :
+The examples of buildings process that are given into thsi page can be modified by using arguments of cmake line :
 * ``-DWITH_MPI`` : if OFF , the mpi application ``mvle`` will not be built, if ON it will require that mpi is intalled on your computer. 
 * ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
 * ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
