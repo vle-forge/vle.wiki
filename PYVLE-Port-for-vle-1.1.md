@@ -1,0 +1,1 @@
+PYVLE is a port of VLE on the software python. It offers the possibility to launch simulations of VLE models from python and to get results into the format of python structures. 
