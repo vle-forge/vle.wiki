@@ -1,3 +1,31 @@
-RVLE is a port of VLE on the software R. It offers the possibility to launch simulations of VLE models from R and to get results into the format of R structures.
+RVLE is a port of VLE on the software R. It offers the possibility to launch simulations of VLE models from R and to get results into the format of R structures. 
 
- 
+Table of content:
+
+* [Get source code](#wiki-getsourcecode)
+* [Generate binary on Win32](#wiki-generatervle)
+
+###<a name="getsourcecode" /> Get source code
+
+You can get sources from either the git repository 
+
+    git clone https://github.com/vle-forge/rvle.git
+    cd rvle/
+    git checkout -b v1.1 origin/v1.1 
+
+###<a name="generatervle" /> Generate binary on Win32
+
+
+export PATH=/C/MinGW/msys/1.0/bin:/c/Program\ Files/R/R-3.1.0/bin/:/c/Rtools/bin:/c/gtkmm/bin:/c/natifvle/install/vle/bin:$PATH
+export PKG_CONFIG_PATH=/c/gtkmm/lib/pkgconfig:/C/MinGW/lib/pkgconfig:/c/natifvle/install/vle/lib/pkgconfig
+export BOOST_ROOT=/C/natifvle/install/boost
+
+R
+> install.packages("RUnit")
+> q()
+
+cd /c/natifvle/rvle
+./autogen.sh
+./configure
+cd ..
+R CMD INSTALL --build rvle
