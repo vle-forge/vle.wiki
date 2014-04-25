@@ -33,7 +33,7 @@ VLE offers the possibility to automatically download and install packages from d
 
 ### VLE ports
 
-VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](wiki/rvle for vle 1.1) and [pyvle](wiki/pyvle for vle 1.1)
+VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](wiki/rvle-for-vle-1.1) and [pyvle](wiki/pyvle-for-vle-1.1).
 
 ### VLE home
 
