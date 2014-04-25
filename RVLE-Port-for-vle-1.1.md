@@ -15,7 +15,7 @@ You can get sources from either the git repository
 
 ###<a name="generatervle" /> Generate binary on Win32
 
-Use a MinGW shell. It is assumed that you used the standard procedure described [here] (Get-vle-from-sources-for-vle-1.1) to build vle.
+It is assumed that you used the standard procedure described [here] (Get-vle-from-sources-for-vle-1.1#buildwin32) to build vle. Use a MinGW shell, not that we use the windows prompt for vle .
 
 
     export PATH=/C/MinGW/msys/1.0/bin:/c/Program\ Files/R/R-3.1.0/bin/:/c/Rtools/bin:/c/gtkmm/bin:/c/natifvle/install/vle/bin:$PATH
