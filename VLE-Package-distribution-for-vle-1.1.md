@@ -1,5 +1,5 @@
 VLE provides its own packages distribution (see [Package Distribution](package-distribution-for-vle-1.1)).
-It contains in packages for modeling extensions, outputs and tools. 
+It contains packages for modeling extensions, outputs and tools. 
 
 The VLE packages provided by this distribution are :
 
