@@ -9,7 +9,7 @@ Installation process is given on the download page.
 
 ### Applications 
 
-VLE provides three applications : [vle](vle-application-for-vle-1.1), [gvle](gvle-application-for-vle-1.1) and [mvle](mvle-application-for-vle-1.1). ``vle`` is required to simulate the models, ``gvle`` is the gui interface for dsigning models and ``mvle`` is required to use mpi for parallelising simulations. Note that a mpi library should be available for building ``mvle`` (see the building options of the [build page](Get-vle-from-sources-for-vle-1.1))
+VLE provides three applications : [vle](vle-application-for-vle-1.1), [gvle](gvle-application-for-vle-1.1) and [mvle](mvle-application-for-vle-1.1). ``vle`` is required to simulate the models, ``gvle`` is the gui interface for designing models and ``mvle`` is required to use mpi for parallelising simulations. Note that a mpi library should be available for building ``mvle`` (see the building options of the [build page](Get-vle-from-sources-for-vle-1.1))
 
 ### VPZ files
 
