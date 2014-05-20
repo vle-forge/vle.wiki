@@ -4,18 +4,17 @@ It contains packages for modeling extensions, outputs and tools.
 The VLE packages provided by this distribution are :
 
 * vle.output : management of simulation outputs (file, console, etc..)
+* ext.muparser : required for vle.forrester only
 * vle.extension.difference-equation : modelisation of difference equations
 * vle.extension.differential-equations : modelisation of differential equations (Euler, RK4 and QSS2 integration scheme)
 * vle.extension.decision : modelisation of decision processes
-* vle.extension.celldevs : cellular automata
-* vle.extension.petrinet : modelisation of petrinets
-* vle.extension.cellqss
-* vle.extension.fsa : finite state automata
-* vle.extension.forrester : Forrester based modelisation (system dynamics)
 * vle.extension.dsdevs : Dynamic Structure DEVS
-* ext.muparser
+* vle.extension.fsa : finite state automata
+* vle.extension.petrinet : modelisation of petrinets
+* vle.extension.celldevs : cellular automata
+* vle.extension.cellqss
+* vle.extension.forrester : Forrester based modelisation (system dynamics)
 * vle.examples : some VLE examples and packages tests 
-
 
 ### Install packages using the CLI option remote
 
