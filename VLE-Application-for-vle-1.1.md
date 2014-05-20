@@ -1,10 +1,21 @@
 The <tt>vle</tt> application is the CLI (command line interface) of the VLE project.
-To acces to this application :
+
+Table of content:
+
+* [How to use CLI application](#wiki-UseCLI)
+* [The help message](#wiki-HelpMessage)
+* [The _package_ mode ](#wiki-PackageMode)
+* [The _remote_ mode ](#wiki-RemoteMode)
+* [The _config_ mode ](#wiki-ConfigMode)
+
+###<a name="UseCLI" /> How to use CLI application
+
+To get access to this application :
 * On Linux/Unix, simply type the command ``vle --help`` in a terminal. The CLI vle has to be into the <tt>PATH</tt>.
 * On Windows, open a command interpreter (application 'cmd') and type the absolute path to the vle binary location e.g. : ``c:\vle-1.1\bin\vle --help``. By default vle is not set into the path, otherwise the command ``vle --help`` should work.
 
 
-### The help message 
+###<a name="HelpMessage" /> The help message 
 
 The command ``vle --help`` should produce the following message.
 
@@ -53,7 +64,7 @@ The command ``vle --help`` should produce the following message.
                                 vle -C vle.author me
                                 vle -C gvle.editor.font Monospace 10
   
-### The _package_ mode 
+###<a name="PackageMode" /> The _package_ mode 
 
 The _package_ mode of vle application `vle -P mypackage` is used to manipulate packages. A typical use case of these commands is :
 
@@ -67,7 +78,7 @@ If you want to remove the binaries of your application you can use `vle -P mypac
 
 If you want to produce a compressed archive of your package in order to share it with others, you can call the command `vle -P mypackage package`.
 
-### The _remote_ mode 
+###<a name="RemodeMode" /> The _remote_ mode 
 
 The _remote_ mode of vle application `vle --remote` is used to download or install packages that are available in [distributions](Package-distribution-for-vle-1.1). It is an experimental feature available since vle-1.1. One can declare new remote distributions by adding remote URL into the [vle.conf file](VLE-configuration-file-for-vle-1.1). Be very carefull to add only URLs you trust in. By default, there is the [VLE distribution](VLE-Package-distribution-for-vle-1.1). A typical use case of these commands is :
 
@@ -82,6 +93,6 @@ The command gives the packages that have been found and the URL where they are s
 
 Finally you can install the package with the command `vle -R install vle.output` this will download into a temporary directory the package source and launch the compilation processes described into the _package_ mode. 
 
-### The _configuration_ mode 
+###<a name="ConfigMode" /> The _configuration_ mode 
 
 The _configuration_ mode  <tt>vle -C</tt> is a feature that allows you to update values of the [vle.conf file](VLE-configuration-file-for-vle-1.1). It is provided so that users do not edit the vle.conf file directly.
