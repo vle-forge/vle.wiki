@@ -1,5 +1,5 @@
 VLE offers the possibility to define its own distribution of packages. 
-This is a new feature and is still considered as experimental. A distribution is an URL where are stored packages and a description file <tt>packages.pkg</tt>. 
+This is a new feature and is still considered as experimental. A distribution is a set of [VLE packages](VLE Packages for vle 1.1) provided on an URL and a description file <tt>packages.pkg</tt>. 
 For an example, you can look at the [VLE distribution](VLE-Package-distribution-for-vle-1.1).
 
 Table of content:
