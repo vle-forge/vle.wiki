@@ -9,7 +9,11 @@ Table of content:
 
 ###<a name="UseADistribution" /> How to use a distribution
 
-To use a package distribution you have to add a remote URL into your vle.conf file (see the remote preferences of [vle.conf documentation](VLE-configuration-file-for-vle-1.1)). Be carefull to add only URLs that you trust in. For example to ad an URL of a distribution <tt>http://mydistribution/</tt>, update the following line
+To use a package distribution you have to add a remote URL into your vle.conf file (see the remote preferences of [vle.conf documentation](VLE-configuration-file-for-vle-1.1)). Be carefull to add only URLs that you trust in. For example to add an URL of a distribution <tt>http://mydistribution/</tt>, update the following line
+
+    vle.remote.url=http://www.vle-project.org/pub/1.1
+
+with
 
     vle.remote.url=http://www.vle-project.org/pub/1.1,http://mydistribution/
 
