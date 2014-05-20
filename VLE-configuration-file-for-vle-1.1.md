@@ -65,6 +65,9 @@ The remote preferences (starting with <tt>vle.remote.*</tt>) are the preferences
 
     vle.remote.url=http://www.vle-project.org/pub/1.1,http://mydistribution/
 
-Be carefull to add only urls that you trust in.
+Be carefull to add only urls that you trust in. Then perfom an update of the local view of the remote packages:
+
+    vle --remote update
+
 
 
