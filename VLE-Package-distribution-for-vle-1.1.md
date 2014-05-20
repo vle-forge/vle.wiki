@@ -23,7 +23,7 @@ The VLE packages provided by this distribution are :
 
 ### Install packages by downloading the source code
 
-The URL of the distribution is : [http://www.vle-project.org/pub/1.1/](http://www.vle-project.org/pub/1.1/). A global archive is also provided on the VLE website.
+The URL of the distribution is : [http://www.vle-project.org/pub/1.1/](http://www.vle-project.org/pub/1.1/). A global archive is also provided on the VLE website :
 [VLE 1.1 specific page](http://www.vle-project.org/wiki/VLE-1.1).
 
 ### Install packages using the package repository
