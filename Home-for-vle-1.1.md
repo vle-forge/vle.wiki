@@ -25,12 +25,8 @@ The VPZ files are generally located into the ``exp`` directory of a [VLE package
 
 VLE provides packages for models, extensions, external libraries. See the [VLE packages page](VLE-Packages-for-vle 1.1). For users, modeling consists in developping its own package.
 
-In order to use a distribution already available see [this documentation](Install-remote-packages-for-vle-1.1).
-The modeling extension and tools developped by the VLE development team are thus provided into the [VLE package distribution](VLE-Package-distribution-for-vle-1.1). 
-
-In order to distribute your own packages you can provide a [distribution](Package-distribution-for-vle-1.1).
-VLE offers the possibility to automatically download and install packages from distributions. 
-
+VLE [package distributions](Package-distribution-for-vle-1.1) are sets of VLE packages available through http. You can either use a distribution which is already available or provide your own distribution. VLE offers the possibility to automatically download and install packages from distributions.The modeling extension and tools developped by the VLE development team are thus provided into the [VLE package distribution](VLE-Package-distribution-for-vle-1.1).
+ 
 ### VLE ports
 
 VLE provides port to other languages R, python. Works around matlab and java ports have been coducted but are not distributed for the moment. See pages [rvle](rvle-port-for-vle-1.1) and [pyvle](pyvle-port-for-vle-1.1).
