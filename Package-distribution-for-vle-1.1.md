@@ -17,6 +17,7 @@ Then perfom an update of the local view of the remote packages:
 
     vle --remote update
 
+To install packages from this distribution you can use the remote mode the [vle CLI] (VLE-Application-for-vle-1.1).
 
 ###<a name="contentOfDistribution" /> Content of a distribution
 
@@ -57,7 +58,7 @@ The <tt>packages.pkg</tt> is simply the concatenation of the <tt>Description.txt
      MD5sum: xxxx
     
 
-The <tt>tar.bz2</tt> files are compressed archives of the source code of packages. For the moment only source code is provided into distribution. During install, the compilation process is called. See the remote mode of the [vle CLI] (VLE-Application-for-vle-1.1).
+The <tt>tar.bz2</tt> files are compressed archives of the source code of packages. For the moment only source code is provided into distribution.
 
 
 
