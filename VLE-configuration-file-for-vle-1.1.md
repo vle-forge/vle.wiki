@@ -63,7 +63,7 @@ The package preferences (starting with <tt>vle.packages.*</tt>) are essentially 
 
 The remote preferences (starting with <tt>vle.remote.*</tt>) are the preferences related to the remote features of vle. You can for example add remote URL pointing to a [package distribution](Package-distribution-for-vle-1.1) with setting the preference :
 
-    vle.remote.url=http://www.vle-project.org/pub/1.1,http:/mydistribution/
+    vle.remote.url=http://www.vle-project.org/pub/1.1,http://mydistribution/
 
 Be carefull to add only urls that you trust in.
 
