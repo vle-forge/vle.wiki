@@ -196,6 +196,7 @@ You should consider using the binaries of vle.
        ** http://ftp.acc.umu.se/pub/GNOME/binaries/win32/gtksourceview/2.10/gtksourceview-2.10.0.zip
        ** http://ftp.acc.umu.se/pub/GNOME/binaries/win32/gtksourceview/2.10/gtksourceview-dev-2.10.0.zip
        ** Unzip files into the default directory C:\gtkmm
+       ** Copy libgtksourceview-2.0-0.dll into C:\gtkmm\redist
 
 2.7) Clone VLE
 
