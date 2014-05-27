@@ -57,12 +57,12 @@ The examples of buildings process that are given into this page can be modified 
          libboost-serialization1.48-dev libboost-date-time1.48-dev libboost-filesystem1.48-dev \
          libboost-test1.48-dev libboost-regex1.48-dev libboost-program-options1.48-dev         \
          libboost-thread1.48-dev libboost-chrono1.48-dev libattr1-dev liblzma-dev libacl1-dev  \
-         libarchive-dev libcurl4-gnutls-dev nettle-dev libssl-dev openssl 
+         libarchive-dev libcurl4-gnutls-dev nettle-dev libssl-dev openssl libgtksourceview2.0-dev
     # download and build VLE
     cd vle-1.1
     mkdir build
     cd build
-    cmake -DWITH_GTKSOURCEVIEW=OFF -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=ON \
+    cmake -DWITH_GTKSOURCEVIEW=ON -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=ON \
           -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo              \
           -DCMAKE_INSTALL_PREFIX=/usr ..
     make
