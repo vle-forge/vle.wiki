@@ -13,7 +13,7 @@ The VLE packages provided by this distribution are :
 * vle.extension.petrinet : modelisation of petrinets
 * vle.extension.celldevs : cellular automata
 * vle.extension.cellqss
-* vle.extension.forrester : Forrester based modelisation (system dynamics)
+* vle.forrester : Forrester based modelisation (system dynamics)
 * vle.examples : some VLE examples and packages tests 
 
 ### Install packages using the CLI option remote
