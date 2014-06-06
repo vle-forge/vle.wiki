@@ -9,7 +9,7 @@ Table of content:
 * [Building options](#wiki-buildingoptions)
 * [Build on Debian Sid ](#wiki-builddebiansid)
 * [Build on Ubuntu 12.04](#wiki-buildubuntu12.04)
-* [Build on Ubuntu 12.10](#wiki-buildubuntu12.10)
+* [Build on Ubuntu 14.04](#wiki-buildubuntu14.04)
 * [Building a Deb package (Ubuntu or Debian)](#wiki-debpackage)
 * [Building a RPM package (RedHat)](#wiki-rpmpackage)
 * [Build on Win32 (not recommended)](#wiki-buildwin32)
@@ -68,7 +68,7 @@ The examples of buildings process that are given into this page can be modified 
     make
     sudo make install
 
-###<a name="buildubuntu12.10" /> Build on Ubuntu 12.10
+###<a name="buildubuntu14.04" /> Build on Ubuntu 14.04
 
     # install the dependencies
     sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libboost1.49-dev  \
