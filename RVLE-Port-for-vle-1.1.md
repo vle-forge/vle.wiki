@@ -3,7 +3,14 @@ RVLE is a port of VLE on the software R. It offers the possibility to launch sim
 Table of content:
 
 * [Get source code](#wiki-getsourcecode)
+* [Get binary for Win32](#wiki-getbinary)
 * [Generate binary on Win32](#wiki-generatervle)
+
+###<a name="getbinary" /> Get binary for Win32
+
+You can get Win32 binary on the Download page :
+
+    http://www.vle-project.org/wiki/VLE-1.1#Download
 
 ###<a name="getsourcecode" /> Get source code
 
