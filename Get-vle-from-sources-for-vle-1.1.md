@@ -74,9 +74,9 @@ The examples of buildings process that are given into this page can be modified 
     sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev \
         libboost1.55-dev libboost-serialization1.55-dev \
         libboost-date-time1.55-dev libboost-filesystem1.55-dev \
-        libboost-test1.55-dev libboost-regex1.55-dev \ 
+        libboost-test1.55-dev libboost-regex1.55-dev \
         libboost-program-options1.55-dev libboost-thread1.55-dev \
-        libboost-chrono1.55-dev libattr1-dev liblzma-dev libacl1-dev  \
+        libboost-chrono1.55-dev libattr1-dev liblzma-dev libacl1-dev \
         libarchive-dev libcurl4-gnutls-dev nettle-dev libssl-dev openssl 
      # build vle
      cd vle
