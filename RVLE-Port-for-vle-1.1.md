@@ -8,9 +8,7 @@ Table of content:
 
 ###<a name="getbinary" /> Get binary for Win32
 
-You can get Win32 binary on the Download page :
-
-    http://www.vle-project.org/wiki/VLE-1.1#Download
+You can get Win32 binary of rvle on the [Download Page of vle-1.1](http://www.vle-project.org/wiki/VLE-1.1#Download)
 
 ###<a name="getsourcecode" /> Get source code
 
