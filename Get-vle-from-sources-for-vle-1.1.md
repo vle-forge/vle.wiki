@@ -20,10 +20,10 @@ You can get sources from either the git repository
 
     git clone https://github.com/vle-forge/vle.git
     cd vle/
-    git checkout -b v1.1 origin/master1.1 
+    git checkout -b v1.1.2 origin/v1.1.2 
 
 Or the source archive : 
-* Download [vle-1.1](http://sourceforge.net/projects/vle/files/1.1/1.1.0/vle-1.1.0.tar.gz)  on sourceforge
+* Download [vle-1.1](http://sourceforge.net/projects/vle/files/1.1/1.1.2/vle-1.1.2.tar.gz)  on sourceforge
 * decompress the archive (use ``tar xfz`` on linux and for example 7zip on windows)
 
 ### <a name="buildingoptions" /> Building options.
