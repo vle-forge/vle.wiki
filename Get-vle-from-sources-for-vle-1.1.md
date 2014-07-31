@@ -20,7 +20,7 @@ You can get sources from either the git repository
 
     git clone https://github.com/vle-forge/vle.git
     cd vle/
-    git checkout -b v1.1.2 origin/v1.1.2 
+    git checkout -b v1.1.2 v1.1.2 
 
 Or the source archive : 
 * Download [vle-1.1](http://sourceforge.net/projects/vle/files/1.1/1.1.2/vle-1.1.2.tar.gz)  on sourceforge
