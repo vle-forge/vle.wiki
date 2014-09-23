@@ -33,10 +33,10 @@ The examples of buildings process that are given into this page can be modified 
 * ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
 * ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
 
-###<a name="builddebiansid" /> Build on Debian Sid  
+###<a name="builddebiansid" /> Build on Debian Sid, Jessie and Wheezy
 
     # install the dependencies
-    sudo aptitude install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libgtksourceviewmm-2.0-dev \
+    sudo aptitude install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libgtksourceview2.0-dev \
        libboost-dev libboost-serialization-dev libboost-date-time-dev libboost-filesystem-dev  \
        libboost-test-dev  libboost-regex-dev libboost-program-options-dev libboost-thread-dev \
       libboost-chrono-dev libarchive-dev libasio-dev libopenmpi-dev openmpi-bin
@@ -53,11 +53,11 @@ The examples of buildings process that are given into this page can be modified 
 ###<a name="buildubuntu12.04" /> Build on Ubuntu 12.04
 
     # install the dependencies
-    sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libboost1.48-dev  \
-         libboost-serialization1.48-dev libboost-date-time1.48-dev libboost-filesystem1.48-dev \
-         libboost-test1.48-dev libboost-regex1.48-dev libboost-program-options1.48-dev         \
-         libboost-thread1.48-dev libboost-chrono1.48-dev libattr1-dev liblzma-dev libacl1-dev  \
-         libarchive-dev libcurl4-gnutls-dev nettle-dev libssl-dev openssl libgtksourceview2.0-dev
+    sudo apt-get install cmake g++ libgtkmm-2.4-dev libgtksourceview2.0-dev libglademm-2.4-dev \
+         libboost1.48-dev libboost-serialization1.48-dev libboost-date-time1.48-dev \
+         libboost-filesystem1.48-dev libboost-test1.48-dev libboost-regex1.48-dev \
+         libboost-program-options1.48-dev libboost-thread1.48-dev libboost-chrono1.48-dev \
+         libarchive-dev
     # download and build VLE
     cd vle-1.1
     mkdir build
@@ -71,13 +71,12 @@ The examples of buildings process that are given into this page can be modified 
 ###<a name="buildubuntu14.04" /> Build on Ubuntu 14.04
 
     # install the dependencies
-    sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev \
+    sudo apt-get install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libgtksourceview2.0-dev \
         libboost1.55-dev libboost-serialization1.55-dev \
         libboost-date-time1.55-dev libboost-filesystem1.55-dev \
         libboost-test1.55-dev libboost-regex1.55-dev \
         libboost-program-options1.55-dev libboost-thread1.55-dev \
-        libboost-chrono1.55-dev libattr1-dev liblzma-dev libacl1-dev \
-        libarchive-dev libcurl4-gnutls-dev nettle-dev libssl-dev openssl 
+        libboost-chrono1.55-dev libarchive-dev
      # build vle
      cd vle
      mkdir build
@@ -354,6 +353,5 @@ For windows 64 bits, execute the .reg file:
     [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\VLE Development Team\VLE 1.1.0]
     @="z:\\install"
     "path"="Z:\\install"
-
 
 
