@@ -6,10 +6,6 @@ Table of content:
 * [Get binary for Win32](#wiki-getbinary)
 * [Generate binary on Win32](#wiki-generatervle)
 
-###<a name="getbinary" /> Get binary for Win32
-
-You can get Win32 binary of rvle on the [Download Page of vle-1.1](http://www.vle-project.org/wiki/VLE-1.1#Download)
-
 ###<a name="getsourcecode" /> Get source code
 
 You can get sources from either the git repository 
@@ -17,6 +13,10 @@ You can get sources from either the git repository
     git clone https://github.com/vle-forge/rvle.git
     cd rvle/
     git checkout -b v1.1 origin/v1.1 
+
+###<a name="getbinary" /> Get binary for Win32
+
+You can get Win32 binary of rvle on the [Download Page of vle-1.1](http://www.vle-project.org/wiki/VLE-1.1#Download)
 
 ###<a name="generatervle" /> Generate binary on Win32
 
