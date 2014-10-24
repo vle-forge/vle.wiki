@@ -68,7 +68,7 @@ For examples the <tt>CMakeLists.txt</tt> file at the root directory declares the
 In order to design the model the application [gvle application](GVLE-Application-for-vle-1.1) is required.
 Designing the model means modifying the VPZ files of your package. These files are basically XML files and could be edited directly with a text editor; nevertheless <tt>gvle</tt> provides a gui to manipulate VPZ.   
 
-Otherwise in order to perform simulations, using the [vle application](GVLE-Application-for-vle-1.1) in the _package_ mode is sufficient. Also <tt>gvle</tt> provides some of these commands such as _clean_, _rclean_, _configure_, _build_ and _create_.
+Otherwise in order to perform simulations, using the [vle application](vle-application-for-vle-1.1) in the _package_ mode is sufficient. Also <tt>gvle</tt> provides some of these commands such as _clean_, _rclean_, _configure_, _build_ and _create_.
 
 
 
