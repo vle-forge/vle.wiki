@@ -3,22 +3,29 @@ RVLE is a port of VLE on the software R. It offers the possibility to launch sim
 Table of content:
 
 * [Get source code](#wiki-getsourcecode)
+* [Install package for Linux](#wiki-rvlelinux)
 * [Get binary for Win32](#wiki-getbinary)
-* [Generate binary on Win32](#wiki-generatervle)
+* [Generate binary on Win32 (not recommended)](#wiki-generatervle)
 
 ###<a name="getsourcecode" /> Get source code
 
-You can get sources from either the git repository 
+An archive of source code can be found on the [Download Page of vle-1.1](http://www.vle-project.org/wiki/VLE-1.1#Download) 
+
+You can also get sources from  git repository 
 
     git clone https://github.com/vle-forge/rvle.git
     cd rvle/
     git checkout -b v1.1 origin/v1.1 
 
+###<a name="rvlelinux" /> Install package for Linux
+
+Get source code and read the README.rst file at the root of the directory.
+
 ###<a name="getbinary" /> Get binary for Win32
 
 You can get Win32 binary of rvle on the [Download Page of vle-1.1](http://www.vle-project.org/wiki/VLE-1.1#Download)
 
-###<a name="generatervle" /> Generate binary on Win32
+###<a name="generatervle" /> Generate binary on Win32 (not recommended)
 
 It is assumed that you used the standard procedure described [here] (Get-vle-from-sources-for-vle-1.1#buildwin32) to build vle. Use a MinGW shell, not that we use the windows prompt for vle .
 
