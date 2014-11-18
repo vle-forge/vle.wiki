@@ -12,4 +12,5 @@ a) In the directory ``mypkg/cmake``, remove all files and add all files are here
 
 b) Replace the file mypkg/CMakeLists.txt by this one https://github.com/vle-forge/vle/blob/master/share/template/package/CMakeLists.txt. Update the project name : replace MyProject into the line PROJECT(MyProject) by your package name. 
 
+c) Replace the file mypkg/src/CMakeLists.txt by this one https://github.com/vle-forge/vle/blob/master/share/template/package/src/CMakeLists.txt.
 
