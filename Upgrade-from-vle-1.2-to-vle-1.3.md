@@ -4,3 +4,10 @@ To update the packages developped with vle-1.2 :
 
 WARNING: The vle-1.3 is not yet realeased. This page is under construction.
 
+### Upgrade your package developped under vle-1.2
+
+1) Update the cmake scripts. 
+
+a) In the directory ``mypkg/cmake``, remove all files and add all files are here : https://github.com/vle-forge/vle/tree/master/share/template/package/cmake. 
+
+
