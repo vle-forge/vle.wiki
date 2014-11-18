@@ -6,7 +6,7 @@ WARNING: The vle-1.3 is not yet realeased. This page is under construction.
 
 ### Upgrade your package developped under vle-1.2
 
-# Update the cmake scripts. 
+#### Update the cmake scripts. 
 
 a) In the directory ``mypkg/cmake``, remove all files and add all files are here : https://github.com/vle-forge/vle/tree/master/share/template/package/cmake. 
 
@@ -14,4 +14,4 @@ b) Replace the file ``mypkg/CMakeLists.txt`` by this one https://github.com/vle-
 
 c) Replace the file ``mypkg/src/CMakeLists.txt`` by this one https://github.com/vle-forge/vle/blob/master/share/template/package/src/CMakeLists.txt.
 
-# Update the cpp files into ``mypkg/src/``. 
+#### Update the cpp files into ``mypkg/src/``. 
