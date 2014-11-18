@@ -19,9 +19,9 @@ c) Replace the file ``mypkg/src/CMakeLists.txt`` by this one https://github.com/
 a) In the directory ``mypkg/src``, the cpp files which are VLE dynamics should have this header into cpp comments:
 
          // @@tagdynamic@@
-         // @@tagdepends: vle.extension.difference-equation, myotherpkg @@endtagdepends
+         // @@tagdepends: vle.extension.decision, myotherpkg @@endtagdepends
 
-The first line states that this cpp is VLE dynamic and chould be compiled by the cmake project. 
+The first line states that this cpp is a VLE dynamic and should be compiled by the cmake project. 
 The second line gives the list of packages which are required for compiling the current package (mypkg).
 For more documentation, take a look at the ``VleUtilsConfig.cmake`` file into ``mypkg/cmake``.
 
