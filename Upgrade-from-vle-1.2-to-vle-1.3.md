@@ -14,4 +14,14 @@ b) Replace the file ``mypkg/CMakeLists.txt`` by this one https://github.com/vle-
 
 c) Replace the file ``mypkg/src/CMakeLists.txt`` by this one https://github.com/vle-forge/vle/blob/master/share/template/package/src/CMakeLists.txt.
 
-#### Update the cpp files into ``mypkg/src/``. 
+#### Update the cpp files into ``mypkg/src/``.
+
+a) In the directory ``mypkg/src``, the cpp files which are VLE dynamics should have this header into cpp comments:
+
+         // @@tagdynamic@@
+         // @@tagdepends: vle.extension.difference-equation, myotherpkg @@endtagdepends
+
+The first line states that this cpp is VLE dynamic and chould be compiled by the cmake project. 
+The second line gives the list of packages which are required for compiling the current package (mypkg).
+For more documentation, take a look at the ``VleUtilsConfig.cmake`` file into ``mypkg/cmake``.
+
