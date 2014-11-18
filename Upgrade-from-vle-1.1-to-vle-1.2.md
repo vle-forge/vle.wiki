@@ -25,4 +25,6 @@ b) add the specific condition called "simulation_engine" with begin and duration
           <port name="duration">
             <double>0.5</double>
           </port> 
-      </condition>
+        </condition>
+        ...
+      </conditions>
