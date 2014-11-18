@@ -25,3 +25,6 @@ The first line states that this cpp is a VLE dynamic and should be compiled by t
 The second line gives the list of packages which are required for compiling the current package (mypkg).
 For more documentation, take a look at the ``VleUtilsConfig.cmake`` file into ``mypkg/cmake``.
 
+#### Update the file ``mypkg/Description.txt``
+
+The list of packages required to build all VLE dynamics (see tagdepends above) must be given to fill the ``Build-Depends`` part.
