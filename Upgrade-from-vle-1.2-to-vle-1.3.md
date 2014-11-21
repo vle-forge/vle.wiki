@@ -14,6 +14,11 @@ b) Replace the file ``mypkg/CMakeLists.txt`` by this one https://github.com/vle-
 
 c) Replace the file ``mypkg/src/CMakeLists.txt`` by this one https://github.com/vle-forge/vle/blob/master/share/template/package/src/CMakeLists.txt.
 
+If you need to install hpp files you can add the following line:
+
+        install(DIRECTORY . DESTINATION src FILES_MATCHING PATTERN "*.hpp")
+
+
 #### Update the cpp files into ``mypkg/src/``.
 
 a) In the directory ``mypkg/src``, the cpp files which are VLE dynamics should have this header into cpp comments:
