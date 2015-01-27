@@ -1,5 +1,5 @@
     # install the dependencies
-    sudo aptitude install cmake g++ libgtkmm-3.0-dev libgtksourceview-2.0-dev \
+    sudo aptitude install cmake g++ libgtkmm-3.0-dev libgtksourceview-3.0-dev \
        libboost-dev libboost-serialization-dev libboost-date-time-dev libboost-filesystem-dev  \
        libboost-test-dev  libboost-regex-dev libboost-program-options-dev libboost-thread-dev \
        libboost-chrono-dev libarchive-dev libasio-dev
