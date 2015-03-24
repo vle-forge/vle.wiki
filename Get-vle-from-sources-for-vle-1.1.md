@@ -32,6 +32,7 @@ The examples of buildings process that are given into this page can be modified 
 * ``-DWITH_MPI`` : if OFF , the mpi application ``mvle`` will not be built, if ON it will require that mpi is intalled on your computer. 
 * ``-DWITH_GTK`` : if OFF, the gui application ``gvle`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle for the design of the model.
 * ``-DWITH_GTKSOURCEVIEW`` : on several linux OS gtksourceview which is used for the syntax highlighting on the gvle editor is not availabe. This option has no meanings if WITH_GTK is OFF.
+* ``-DWITH_QT`` : if OFF, the gui application ``gvle2`` will not be built, this can be usefull if it is not required. For example if you just want to launch simulations on a cluster, you do not need gvle2 for the design of the model.
 
 ###<a name="builddebiansid" /> Build on Debian Sid, Jessie and Wheezy
 
@@ -76,7 +77,7 @@ The examples of buildings process that are given into this page can be modified 
         libboost-date-time1.55-dev libboost-filesystem1.55-dev \
         libboost-test1.55-dev libboost-regex1.55-dev \
         libboost-program-options1.55-dev libboost-thread1.55-dev \
-        libboost-chrono1.55-dev libarchive-dev
+        libboost-chrono1.55-dev libarchive-dev libqt4-dev
      # build vle
      cd vle
      mkdir build
@@ -353,5 +354,4 @@ For windows 64 bits, execute the .reg file:
     [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\VLE Development Team\VLE 1.1.0]
     @="z:\\install"
     "path"="Z:\\install"
-
 
