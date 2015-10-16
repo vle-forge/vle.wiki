@@ -1,4 +1,4 @@
-This wiki is intented to give technical details for the [vle-project](http://www.vle-project.org/wiki/Main_Page).
+This wiki is intended to give technical details for the [vle-project](http://www.vle-project.org).
 It provides documentation for the following vle versions :
 
 * [vle-1.0](wiki/Home-for-vle-1.0)
