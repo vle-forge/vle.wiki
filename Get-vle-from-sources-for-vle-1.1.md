@@ -40,7 +40,8 @@ The examples of buildings process that are given into this page can be modified 
     sudo aptitude install cmake g++ libgtkmm-2.4-dev libglademm-2.4-dev libgtksourceview2.0-dev \
        libboost-dev libboost-serialization-dev libboost-date-time-dev libboost-filesystem-dev  \
        libboost-test-dev  libboost-regex-dev libboost-program-options-dev libboost-thread-dev \
-      libboost-chrono-dev libarchive-dev libasio-dev libopenmpi-dev openmpi-bin
+       libboost-mpi-dev libboost-graph-dev libboost-serialization-dev libboost-chrono-dev \
+       libarchive-dev libasio-dev libopenmpi-dev openmpi-bin
     # download and build VLE
     cd vle-1.1
     mkdir build
