@@ -46,7 +46,7 @@ The examples of buildings process that are given into this page can be modified 
     cd vle-1.1
     mkdir build
     cd build
-    cmake -DWITH_GTKSOURCEVIEW=OFF -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=ON \
+    cmake -DWITH_GTKSOURCEVIEW=ON -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=ON \
           -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/usr ..
     make
     sudo make install
@@ -83,7 +83,7 @@ The examples of buildings process that are given into this page can be modified 
      cd vle
      mkdir build
      cd build
-     cmake -DWITH_GTKSOURCEVIEW=OFF -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=OFF \
+     cmake -DWITH_GTKSOURCEVIEW=ON -DWITH_GTK=ON -DWITH_CAIRO=ON -DWITH_MPI=OFF \
            -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo              \
            -DCMAKE_INSTALL_PREFIX=/usr ..
      make
